@@ -17,7 +17,7 @@
     "page": "index",
     "key": "little-connections",
     "title": "Little Connections",
-    "summary": "Build interactive concept boards \u2014 vocab, word walls, big ideas.",
+    "summary": "Build interactive concept boards — vocab, word walls, big ideas.",
     "attrs": {
       "data-category": "solutions"
     },
@@ -31,7 +31,7 @@
     "page": "index",
     "key": "little-math",
     "title": "Little Math",
-    "summary": "Place value, operations, fractions & compound shapes \u2014 the complete math toolkit.",
+    "summary": "Place value, operations, fractions & compound shapes — the complete math toolkit.",
     "attrs": {
       "data-category": "solutions"
     },
@@ -45,7 +45,7 @@
     "page": "index",
     "key": "little-maps",
     "title": "Little Maps",
-    "summary": "Create maps, teach geography, and make map activities \u2014 9 base maps included.",
+    "summary": "Create maps, teach geography, and make map activities — 9 base maps included.",
     "attrs": {
       "data-category": "solutions"
     },
@@ -68,7 +68,7 @@
         "attrs": {
           "href": "#little-creations"
         },
-        "text": "Explore collection \u2192"
+        "text": "Explore collection →"
       }
     ],
     "category": "LITTLE CREATIONS",
@@ -89,7 +89,7 @@
         "attrs": {
           "href": "tiny-tools.html"
         },
-        "text": "Explore collection \u2192"
+        "text": "Explore collection →"
       }
     ],
     "category": "TINY TOOLS",
@@ -110,7 +110,7 @@
         "attrs": {
           "href": "little-play.html"
         },
-        "text": "Explore collection \u2192"
+        "text": "Explore collection →"
       }
     ],
     "category": "LITTLE PLAY",
@@ -131,7 +131,7 @@
         "attrs": {
           "href": "#little-solutions"
         },
-        "text": "Explore collection \u2192"
+        "text": "Explore collection →"
       }
     ],
     "category": "LITTLE SOLUTIONS",
@@ -152,7 +152,7 @@
         "attrs": {
           "href": "#little-creations"
         },
-        "text": "Explore collection \u2192"
+        "text": "Explore collection →"
       }
     ],
     "category": "LITTLE CREATIONS",
@@ -230,7 +230,7 @@
     "page": "little-play",
     "key": "sound-boxes",
     "title": "Sound Boxes",
-    "summary": "Teacher-led phoneme practice with 2\u20136 sound boxes.",
+    "summary": "Teacher-led phoneme practice with 2–6 sound boxes.",
     "attrs": {
       "data-grades": "prek k 1 2",
       "data-price": "free",
@@ -528,7 +528,7 @@
     "category": "Little Play",
     "priceLabel": "$1.99",
     "status": "paid-unavailable",
-    "alt": "Watercolor wooden teaching clock with dot markers and hands pointing to three o\u2019clock."
+    "alt": "Watercolor wooden teaching clock with dot markers and hands pointing to three o’clock."
   },
   {
     "page": "little-play",
@@ -626,7 +626,7 @@
     "page": "tiny-tools",
     "key": "sound-boxes",
     "title": "Sound Boxes",
-    "summary": "Teacher-led phoneme practice with 2\u20136 sound boxes.",
+    "summary": "Teacher-led phoneme practice with 2–6 sound boxes.",
     "attrs": {
       "data-cat": "Learning",
       "data-name": "sound boxes"
@@ -715,8 +715,8 @@
   {
     "page": "little-play",
     "key": "dogs-spotty-adventure",
-    "title": "Dog\u2019s Spotty Adventure",
-    "summary": "Find colorful messes, count Dog\u2019s spots, and scrub them away.",
+    "title": "Dog’s Spotty Adventure",
+    "summary": "Find colorful messes, count Dog’s spots, and scrub them away.",
     "attrs": {
       "id": "dogs-spotty-adventure",
       "data-grades": "prek k",
@@ -728,7 +728,7 @@
     "category": "Book Companion Games",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Watercolor illustration for Dog\u2019s Spotty Adventure"
+    "alt": "Watercolor illustration for Dog’s Spotty Adventure"
   },
   {
     "page": "little-play",
@@ -770,7 +770,7 @@
   {
     "page": "little-play",
     "key": "turkeys-disguise-workshop",
-    "title": "Turkey\u2019s Disguise Workshop",
+    "title": "Turkey’s Disguise Workshop",
     "summary": "Look closely, choose matching pieces, and help Turkey look like a farm animal. Compare each finished disguise, then enjoy a costume parade.",
     "attrs": {
       "data-price": "free",
@@ -784,7 +784,7 @@
     "category": "Book Companions",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Turkey\u2019s Disguise Workshop preview",
+    "alt": "Turkey’s Disguise Workshop preview",
     "browseTags": {
       "theme": [
         "Turkeys",
@@ -806,7 +806,7 @@
   {
     "page": "little-play",
     "key": "witchs-wacky-wardrobe",
-    "title": "Witch\u2019s Wacky Wardrobe",
+    "title": "Witch’s Wacky Wardrobe",
     "summary": "Find and extend AB, AAB, and ABC clothesline patterns.",
     "attrs": {
       "id": "witchs-wacky-wardrobe",
@@ -818,12 +818,12 @@
     "category": "Little Play",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Illustrated game card for Witch\u2019s Wacky Wardrobe"
+    "alt": "Illustrated game card for Witch’s Wacky Wardrobe"
   },
   {
     "page": "little-play",
     "key": "frankies-bandage-boo-boos",
-    "title": "Frankie\u2019s Bandage Boo-Boos",
+    "title": "Frankie’s Bandage Boo-Boos",
     "summary": "Name body parts and follow gentle spoken directions.",
     "attrs": {
       "id": "frankies-bandage-boo-boos",
@@ -835,7 +835,7 @@
     "category": "Little Play",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Illustrated game card for Frankie\u2019s Bandage Boo-Boos"
+    "alt": "Illustrated game card for Frankie’s Bandage Boo-Boos"
   },
   {
     "page": "little-play",
@@ -874,8 +874,8 @@
   {
     "page": "little-play",
     "key": "turkey-pizza-delivery",
-    "title": "Turkey\u2019s Pizza Delivery",
-    "summary": "Count toppings and match each pizza to an animal\u2019s order.",
+    "title": "Turkey’s Pizza Delivery",
+    "summary": "Count toppings and match each pizza to an animal’s order.",
     "attrs": {
       "id": "turkey-pizza-delivery",
       "data-grades": "prek k",
@@ -886,7 +886,7 @@
     "category": "Little Play",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Illustrated game card for Turkey\u2019s Pizza Delivery"
+    "alt": "Illustrated game card for Turkey’s Pizza Delivery"
   },
   {
     "page": "little-play",
@@ -998,7 +998,7 @@
   {
     "page": "little-play",
     "key": "turkeys-counting-quest",
-    "title": "Turkey\u2019s Counting Quest",
+    "title": "Turkey’s Counting Quest",
     "summary": "Follow the tracks and find how many! Count turkey footprints in frames, then choose the number that matches.",
     "attrs": {
       "id": "turkeys-counting-quest",
@@ -1198,7 +1198,7 @@
         "attrs": {
           "href": "products/turkey-number-order.html"
         },
-        "text": "View game details \u2192"
+        "text": "View game details →"
       }
     ],
     "category": "Math Games",
@@ -1308,7 +1308,7 @@
         "attrs": {
           "href": "products/sort-the-apples.html"
         },
-        "text": "View game details \u2192"
+        "text": "View game details →"
       }
     ],
     "category": "Math Games",
@@ -1334,7 +1334,7 @@
   {
     "page": "little-play",
     "key": "scarecrows-shape-shop",
-    "title": "Scarecrow\u2019s Shape Shop",
+    "title": "Scarecrow’s Shape Shop",
     "summary": "Find the fabric shape for a nose, buttons, patch and pocket. Choose picture matching, shape names or shape clues, then watch your scarecrow wiggle when he is ready.",
     "attrs": {
       "data-price": "paid",
@@ -1348,7 +1348,7 @@
     "category": "Math Games",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Scarecrow\u2019s Shape Shop preview",
+    "alt": "Scarecrow’s Shape Shop preview",
     "browseTags": {
       "theme": [
         "Scarecrows"
@@ -1369,7 +1369,7 @@
   {
     "page": "little-play",
     "key": "turkeys-feather-fun",
-    "title": "Turkey\u2019s Feather Fun",
+    "title": "Turkey’s Feather Fun",
     "summary": "Count long tail feathers and compare more, same and fewer.",
     "attrs": {
       "data-price": "paid",
@@ -1383,7 +1383,7 @@
     "category": "Early Math",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Turkey\u2019s Feather Fun preview",
+    "alt": "Turkey’s Feather Fun preview",
     "browseTags": {
       "theme": [
         "Turkeys"
@@ -1439,7 +1439,7 @@
   {
     "page": "little-play",
     "key": "old-ladys-silly-parade",
-    "title": "Old Lady\u2019s Silly Parade",
+    "title": "Old Lady’s Silly Parade",
     "summary": "Follow the story order, then arrange pictures in an imaginative parade studio after reading the book together.",
     "attrs": {
       "data-price": "free",
@@ -1453,7 +1453,7 @@
     "category": "Free Book Companion",
     "priceLabel": "Currently unavailable",
     "status": "withdrawn-for-review",
-    "alt": "Old Lady\u2019s Silly Parade preview",
+    "alt": "Old Lady’s Silly Parade preview",
     "browseTags": {
       "theme": [
         "Turkeys"
@@ -1546,7 +1546,7 @@
   {
     "page": "little-play",
     "key": "turkeys-fancy-feathers",
-    "title": "Turkey\u2019s Fancy Feathers",
+    "title": "Turkey’s Fancy Feathers",
     "summary": "Build a colorful turkey tail while practicing repeating patterns, or let each child add a feather to a shared turkey.",
     "attrs": {
       "data-price": "paid",
@@ -1562,7 +1562,7 @@
     "category": "Patterning & Transitions",
     "priceLabel": "$2.99",
     "status": "available",
-    "alt": "Turkey\u2019s Fancy Feathers preview",
+    "alt": "Turkey’s Fancy Feathers preview",
     "browseTags": {
       "theme": [
         "Turkeys"
@@ -1633,7 +1633,7 @@
         "attrs": {
           "href": "products/snowball-word-builders.html"
         },
-        "text": "View game details \u2192"
+        "text": "View game details →"
       }
     ],
     "category": "Literacy Games",
@@ -1658,7 +1658,7 @@
   },
   {
     "key": "sneezys-snowy-do-over",
-    "title": "Sneezy\u2019s Snowy Do-Over",
+    "title": "Sneezy’s Snowy Do-Over",
     "status": "available",
     "priceLabel": "Free",
     "links": [
@@ -1676,11 +1676,117 @@
   },
   {
     "key": "santas-present-delivery",
-    "title": "Santa\u2019s Present Delivery",
+    "title": "Santa’s Present Delivery",
     "status": "available",
     "priceLabel": "$2.99",
     "links": [
       "products/santas-present-delivery.html"
     ]
+  },
+  {
+    "page": "little-play",
+    "key": "ollies-midnight-ride",
+    "title": "Ollie’s Midnight Ride",
+    "summary": "Ollie’s Midnight Ride Ollies Ollie Little Reindeer Nicola Killen Christmas winter snow preschool spatial listening directions sequencing book companion free",
+    "attrs": {
+      "data-price": "free",
+      "data-search": "Ollie’s Midnight Ride Ollies Ollie Little Reindeer Nicola Killen Christmas winter snow preschool spatial listening directions sequencing book companion free",
+      "data-theme": "christmas|snow",
+      "data-season": "winter",
+      "data-topic": "literacy",
+      "data-learning-skill": "listening|sequencing"
+    },
+    "links": [
+      "products/ollies-midnight-ride.html"
+    ],
+    "category": "Book companion",
+    "priceLabel": "Free",
+    "status": "available",
+    "alt": "Ollie’s Midnight Ride gameplay: a one-clue landing on the illustrated winter map"
+  },
+  {
+    "page": "little-play",
+    "key": "sneezys-scoop-shop",
+    "title": "Sneezy’s Scoop Shop",
+    "summary": "sneezy scoop shop sneezy the snowman snow winter math ice cream counting more fewer comparing book companion free",
+    "attrs": {
+      "data-price": "free",
+      "data-search": "sneezy scoop shop sneezy the snowman snow winter math ice cream counting more fewer comparing book companion free",
+      "data-theme": "snow",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|comparing",
+      "data-skill": "math"
+    },
+    "links": [
+      "products/sneezys-scoop-shop.html"
+    ],
+    "category": "Counting & comparing",
+    "priceLabel": "Free",
+    "status": "available",
+    "alt": "Sneezy’s Scoop Shop gameplay"
+  },
+  {
+    "page": "little-play",
+    "key": "look-for-life",
+    "title": "Look for Life!",
+    "summary": "Look for Life! living things and nonliving things a compare and contrast book Kevin Kurtz science sorting living nonliving evidence observation book companion",
+    "attrs": {
+      "data-collection": "book-companion",
+      "data-price": "free",
+      "data-skill": "science",
+      "data-search": "Look for Life! living things and nonliving things a compare and contrast book Kevin Kurtz science sorting living nonliving evidence observation book companion",
+      "data-topic": "science",
+      "data-learning-skill": "sorting|investigation"
+    },
+    "links": [
+      "products/look-for-life.html"
+    ],
+    "category": "Free Book Companion",
+    "priceLabel": "Free",
+    "status": "available",
+    "alt": "Look for Life! menu with two game choices"
+  },
+  {
+    "page": "little-play",
+    "key": "gingerbread-button-match",
+    "title": "Gingerbread Button Match",
+    "summary": "Gingerbread Button Match christmas winter preschool math Look at the gingerbread friend’s nose and choose a candy button with the matching shape.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Gingerbread Button Match christmas winter preschool math Look at the gingerbread friend’s nose and choose a candy button with the matching shape.",
+      "data-theme": "christmas",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "matching|shapes"
+    },
+    "links": [
+      "products/gingerbread-button-match.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Gingerbread Button Match home screen with two play modes and a watercolor gingerbread friend."
+  },
+  {
+    "page": "little-play",
+    "key": "north-pole-fix-it-shop",
+    "title": "North Pole Fix-It Shop",
+    "summary": "North Pole Fix-It Shop christmas winter preschool science Fix a missing part, spot what went wrong, or build a wildly silly toy and test what it does.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "North Pole Fix-It Shop christmas winter preschool science Fix a missing part, spot what went wrong, or build a wildly silly toy and test what it does.",
+      "data-theme": "christmas",
+      "data-season": "winter",
+      "data-topic": "science",
+      "data-learning-skill": "investigation|problem-solving"
+    },
+    "links": [
+      "products/north-pole-fix-it-shop.html"
+    ],
+    "category": "Science",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Workshop home screen with an elf and all three play modes."
   }
 ]

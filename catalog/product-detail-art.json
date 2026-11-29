@@ -171,5 +171,30 @@
     "path": "assets/cards/pump-up-the-parade.png",
     "sha256": "6d713f69ecf9c606377a6151bbd77179bf9907f9dee95061299b82c624c57ee3",
     "alt": "A soft watercolor autumn avenue with cheerful turkey, acorn and dog balloons and a hand pump on warm cream paper"
+  },
+  "ollies-midnight-ride": {
+    "path": "assets/ollies-midnight-ride/02-follow-one-clue.jpg",
+    "sha256": "c0c895f0aeea3f1bead4e0140b6420239c1335ea85875a000d8547a25634771e",
+    "alt": "Ollie’s Midnight Ride gameplay: a one-clue landing on the illustrated winter map"
+  },
+  "sneezys-scoop-shop": {
+    "path": "assets/sneezys-scoop-shop/02-fill-my-order.webp",
+    "sha256": "96d5943166abf0a89c0b0a8228edfcbe952e59ba08ede1af2166e45773237f1a",
+    "alt": "Sneezy’s Scoop Shop gameplay"
+  },
+  "look-for-life": {
+    "path": "assets/look-for-life/gameplay.webp",
+    "sha256": "77d08880bef05d8a72e0348878d09a9478ff896cb97c35a23cbd8c53a924fdc1",
+    "alt": "Look for Life! menu with two game choices"
+  },
+  "gingerbread-button-match": {
+    "path": "assets/gingerbread-button-match/01-cover.webp",
+    "sha256": "d0d1a0365b1491f518e7662be44775cab704e60777ea7028dfe2c54cf9a8a951",
+    "alt": "Gingerbread Button Match home screen with two play modes and a watercolor gingerbread friend."
+  },
+  "north-pole-fix-it-shop": {
+    "path": "assets/north-pole-fix-it-shop/01-cover.webp",
+    "sha256": "0876c94e0d7b1816dbcfaa661c2e2abbdfcb53bf37aef5f7aca5d23143c2eed6",
+    "alt": "Workshop home screen with an elf and all three play modes."
   }
 }
