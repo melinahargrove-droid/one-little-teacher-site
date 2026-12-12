@@ -1788,5 +1788,110 @@
     "priceLabel": "$2.99",
     "status": "available",
     "alt": "Workshop home screen with an elf and all three play modes."
+  },
+  {
+    "page": "little-play",
+    "key": "snowy-winter-woodland",
+    "title": "Snowy Winter Woodland",
+    "summary": "Sweep a flashlight across a moonlit woodland, collect snowflakes one at a time, and watch the lantern brighten as the class counts.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Snowy Winter Woodland Sweep a flashlight across a moonlit woodland, collect snowflakes one at a time, and watch the lantern brighten as the class counts. Winter Winter counting recorded narration",
+      "data-theme": "snow",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|number-matching"
+    },
+    "links": [
+      "products/snowy-winter-woodland.html"
+    ],
+    "category": "Counting",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Snowy Winter Woodland gameplay screenshot"
+  },
+  {
+    "page": "little-play",
+    "key": "place-value-express",
+    "title": "Place Value Express",
+    "summary": "Load the train with the right cargo, send it to the next station, and earn cars for your train.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Place Value Express Load the train with the right cargo, send it to the next station, and earn cars for your train. Year-round Place value recorded narration",
+      "data-theme": "trains",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "place-value|counting"
+    },
+    "links": [
+      "products/place-value-express.html"
+    ],
+    "category": "Place value",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Place Value Express gameplay screenshot"
+  },
+  {
+    "page": "little-play",
+    "key": "how-many-train-cars",
+    "title": "How Many Train Cars?",
+    "summary": "Count the cars, not the engine. See what changes when a car is added or taken away, then build a train to match the number.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "How Many Train Cars? Count the cars, not the engine. See what changes when a car is added or taken away, then build a train to match the number. Year-round Counting and one more or less recorded narration",
+      "data-theme": "trains",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "counting|one-less|comparing"
+    },
+    "links": [
+      "products/how-many-train-cars.html"
+    ],
+    "category": "Counting",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "How Many Train Cars? gameplay screenshot"
+  },
+  {
+    "page": "little-play",
+    "key": "missing-gingerbread-cookie",
+    "title": "The Case of the Missing Gingerbread Cookie",
+    "summary": "Open the case file, listen to witnesses, and compare clues to figure out what happened to the missing gingerbread cookie.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "The Case of the Missing Gingerbread Cookie Open the case file, listen to witnesses, and compare clues to figure out what happened to the missing gingerbread cookie. Christmas Listening and reasoning recorded narration",
+      "data-theme": "christmas",
+      "data-season": "winter",
+      "data-topic": "literacy",
+      "data-learning-skill": "listening|investigation"
+    },
+    "links": [
+      "products/missing-gingerbread-cookie.html"
+    ],
+    "category": "Listening and reasoning",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Case of the Missing Gingerbread Cookie gameplay screenshot"
+  },
+  {
+    "page": "little-play",
+    "key": "one-less-ghost",
+    "title": "One Less Ghost",
+    "summary": "Count the ghosts, watch one fly away, and find how many are left. Two play modes take the countdown all the way to zero.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "One Less Ghost Count the ghosts, watch one fly away, and find how many are left. Two play modes take the countdown all the way to zero. Fall / Halloween Counting backward recorded narration",
+      "data-theme": "halloween",
+      "data-season": "fall",
+      "data-topic": "math",
+      "data-learning-skill": "counting|one-less|comparing"
+    },
+    "links": [
+      "products/one-less-ghost.html"
+    ],
+    "category": "Counting backward",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "One Less Ghost gameplay screenshot"
   }
 ]
