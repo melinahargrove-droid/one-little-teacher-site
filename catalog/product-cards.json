@@ -1893,5 +1893,101 @@
     "priceLabel": "$2.99",
     "status": "available",
     "alt": "One Less Ghost gameplay screenshot"
+  },
+  {
+    "page": "little-play",
+    "key": "counting-christmas-lights",
+    "title": "Counting Christmas Lights",
+    "summary": "Count the Christmas lights one at a time, then tap the Santa holding the matching number.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Counting Christmas Lights christmas winter holiday santa lights counting math number recognition preschool narrated One Little Teacher",
+      "data-theme": "christmas",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|number-order"
+    },
+    "links": [
+      "products/counting-christmas-lights.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Five Christmas lights and Santa hats with number choices."
+  },
+  {
+    "page": "little-play",
+    "key": "the-robot-who-talks-in-pieces",
+    "title": "The Robot Who Talks in Pieces",
+    "summary": "Listen as Robby says a word in pieces. Blend the sounds and choose the matching picture to repair him.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "robots",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "listening"
+    },
+    "links": [
+      "products/the-robot-who-talks-in-pieces.html"
+    ],
+    "category": "Listening and sound blending",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Robot Who Talks in Pieces gameplay"
+  },
+  {
+    "page": "little-play",
+    "key": "penguins-little-skating-rink",
+    "title": "Penguin’s Little Skating Rink",
+    "summary": "Draw on the ice and watch Penguin skate the exact path. Try trails, shapes, and uppercase letters.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "penguins",
+      "data-season": "winter",
+      "data-topic": "literacy",
+      "data-learning-skill": "letter-building"
+    },
+    "links": [
+      "products/penguins-little-skating-rink.html"
+    ],
+    "category": "Pre-writing and letter formation",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Penguin’s Little Skating Rink gameplay",
+    "browseTags": {
+      "theme": [
+        "Penguins"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Literacy"
+      ],
+      "skill": [
+        "Letter Building"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "boos-silly-soup",
+    "title": "Boo’s Silly Soup",
+    "summary": "Match ingredients to Boo’s recipe, tap to count them into the cauldron, and stir for a surprise.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Boo’s Silly Soup Halloween fall autumn ghost cooking recipe soup count counting quantities match ingredient preschool narrated One Little Teacher",
+      "data-theme": "cooking",
+      "data-season": "fall",
+      "data-topic": "math",
+      "data-learning-skill": "counting|listening"
+    },
+    "links": [
+      "products/boos-silly-soup.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Boo, a cauldron, and three complete ingredient bowls under a picture recipe."
   }
 ]
