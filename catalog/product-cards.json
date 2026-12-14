@@ -1989,5 +1989,99 @@
     "priceLabel": "$2.99",
     "status": "available",
     "alt": "Boo, a cauldron, and three complete ingredient bowls under a picture recipe."
+  },
+  {
+    "page": "little-play",
+    "key": "great-christmas-snowball-showdown",
+    "title": "The Great Christmas Snowball Showdown",
+    "summary": "Aim a snowball, knock down the targets, and count as you go in a narrated winter math game.",
+    "attrs": {
+      "data-price": "paid",
+      "data-skill": "math",
+      "data-theme": "snow|christmas",
+      "data-season": "winter|christmas",
+      "data-topic": "math",
+      "data-learning-skill": "counting|one-to-one-correspondence"
+    },
+    "links": [
+      "products/great-christmas-snowball-showdown.html"
+    ],
+    "category": "Counting and number sense",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Great Christmas Snowball Showdown gameplay",
+    "browseTags": {
+      "theme": [
+        "Snow",
+        "Christmas"
+      ],
+      "season": [
+        "Winter",
+        "Christmas"
+      ],
+      "topic": [
+        "Math"
+      ],
+      "skill": [
+        "Counting and number sense"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "little-hot-cocoa-cafe",
+    "title": "The Little Hot Cocoa Café",
+    "summary": "Pour cocoa, count toppings one at a time, and check each order before serving.",
+    "attrs": {
+      "data-price": "paid",
+      "data-skill": "math",
+      "data-theme": "hot-cocoa|food-cooking",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|one-to-one-correspondence"
+    },
+    "links": [
+      "products/little-hot-cocoa-cafe.html"
+    ],
+    "category": "Counting and one-to-one correspondence",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Little Hot Cocoa Café gameplay",
+    "browseTags": {
+      "theme": [
+        "Hot cocoa",
+        "Food & cooking"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Math"
+      ],
+      "skill": [
+        "Counting and one-to-one correspondence"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "walters-shape-webs",
+    "title": "Walter’s Shape Webs",
+    "summary": "Help Walter recognize shapes, spin webs, and make a web of his own. A free, unofficial companion to Walter’s Wonderful Web by Tim Hopgood.",
+    "attrs": {
+      "data-price": "free",
+      "data-theme": "shapes",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "shapes",
+      "data-search": "Walter’s Shape Webs Recognizing and building shapes Help Walter recognize shapes, spin webs, and make a web of his own. A free, unofficial companion to Walter’s Wonderful Web by Tim Hopgood."
+    },
+    "links": [
+      "products/walters-shape-webs.html"
+    ],
+    "category": "Recognizing and building shapes",
+    "priceLabel": "Free book companion",
+    "status": "available",
+    "alt": "Walter’s Shape Webs gameplay"
   }
 ]
