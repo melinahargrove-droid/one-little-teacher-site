@@ -1793,10 +1793,10 @@
     "page": "little-play",
     "key": "snowy-winter-woodland",
     "title": "Snowy Winter Woodland",
-    "summary": "Sweep a flashlight across a moonlit woodland, collect snowflakes one at a time, and watch the lantern brighten as the class counts.",
+    "summary": "Shine a flashlight through the snowy woods, count the snowflakes you find and light the lantern. Can you remember which snowflakes glowed first?",
     "attrs": {
       "data-price": "paid",
-      "data-search": "Snowy Winter Woodland Sweep a flashlight across a moonlit woodland, collect snowflakes one at a time, and watch the lantern brighten as the class counts. Winter Winter counting recorded narration",
+      "data-search": "Snowy Winter Woodland Shine a flashlight through the snowy woods, count the snowflakes you find and light the lantern. Can you remember which snowflakes glowed first? Winter preschool math counting number matching snowflakes flashlight lantern memory sequencing narrated One Little Teacher Snowflake Hunt Free Discovery Light the Lantern Follow the Glow",
       "data-theme": "snow",
       "data-season": "winter",
       "data-topic": "math",
@@ -1808,7 +1808,7 @@
     "category": "Counting",
     "priceLabel": "$2.99",
     "status": "available",
-    "alt": "Snowy Winter Woodland gameplay screenshot"
+    "alt": "The flashlight reveals a snowflake by the stream. The sign asks children to find three."
   },
   {
     "page": "little-play",
@@ -1898,14 +1898,14 @@
     "page": "little-play",
     "key": "counting-christmas-lights",
     "title": "Counting Christmas Lights",
-    "summary": "Count the Christmas lights one at a time, then tap the Santa holding the matching number.",
+    "summary": "Count the lights, light up the number on Santa’s hat, or listen and repeat a colorful sequence.",
     "attrs": {
       "data-price": "paid",
-      "data-search": "Counting Christmas Lights christmas winter holiday santa lights counting math number recognition preschool narrated One Little Teacher",
+      "data-search": "Counting Christmas Lights Christmas holiday winter Santa counting math one-to-one number recognition quantities light it up copy the lights listening sequencing memory music preschool narrated One Little Teacher",
       "data-theme": "christmas",
       "data-season": "winter",
       "data-topic": "math",
-      "data-learning-skill": "counting|number-order"
+      "data-learning-skill": "counting|listening|sequencing"
     },
     "links": [
       "products/counting-christmas-lights.html"
@@ -1913,7 +1913,7 @@
     "category": "Math",
     "priceLabel": "$2.99",
     "status": "available",
-    "alt": "Five Christmas lights and Santa hats with number choices."
+    "alt": "Three numbered lights and two Santas with the numbers 3 and 7."
   },
   {
     "page": "little-play",
@@ -1939,13 +1939,14 @@
     "page": "little-play",
     "key": "penguins-little-skating-rink",
     "title": "Penguin’s Little Skating Rink",
-    "summary": "Draw on the ice and watch Penguin skate the exact path. Try trails, shapes, and uppercase letters.",
+    "summary": "Draw on the ice and watch Penguin skate your path. Trace trails, shapes, letters and numbers, or chase stars across the rink.",
     "attrs": {
       "data-price": "paid",
       "data-theme": "penguins",
       "data-season": "winter",
       "data-topic": "literacy",
-      "data-learning-skill": "letter-building"
+      "data-learning-skill": "letter-building|shapes|counting",
+      "data-search": "Penguin’s Little Skating Rink penguin winter literacy early writing pre-writing tracing letter formation drawing shapes numbers numeral formation digits 0 1 2 3 4 5 6 7 8 9 uppercase letters O T L C S E Free Skate Follow the Trail Skate a Shape Skate a Letter Skate a Number Star Chase counting stars paths lines narrated One Little Teacher"
     },
     "links": [
       "products/penguins-little-skating-rink.html"
@@ -1953,7 +1954,7 @@
     "category": "Pre-writing and letter formation",
     "priceLabel": "$2.99",
     "status": "available",
-    "alt": "Penguin’s Little Skating Rink gameplay",
+    "alt": "Penguin follows a wavy path drawn on the ice.",
     "browseTags": {
       "theme": [
         "Penguins"
@@ -2329,6 +2330,47 @@
         "positional language"
       ]
     }
+  },
+  {
+    "page": "little-play",
+    "key": "leaf-pile-detectives",
+    "title": "Leaf-Pile Detectives",
+    "links": [
+      "products/leaf-pile-detectives.html"
+    ],
+    "category": "Listening, position and patterns",
+    "status": "available",
+    "priceLabel": "$4.99",
+    "summary": "Follow spoken position, color and size clues, remember where animals hid, and finish leaf patterns across six modes.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Leaf-Pile Detectives leaves fall autumn woodland hedgehog bunny mouse hide peekaboo literacy math listening positional-language locations under on inside between follow clues compare color matching size visual memory repeating patterns narrated preschool",
+      "data-theme": "leaves",
+      "data-season": "fall",
+      "data-topic": "literacy",
+      "data-learning-skill": "listening|positional-language|color-matching|comparing|patterns"
+    },
+    "alt": "Woodland friends hide near an autumn bench, leaf piles and a hollow log in Leaf-Pile Detectives."
+  },
+  {
+    "page": "little-play",
+    "key": "santas-reindeer-flashlight-hunt",
+    "title": "Santa’s Reindeer Flashlight Hunt",
+    "summary": "Find nine reindeer with a flashlight, build a team to match a number, or repeat a bell sequence. Rudolph leads the sleigh, and bells ring as it flies away.",
+    "attrs": {
+      "data-price": "paid",
+      "data-search": "Santa reindeer flashlight Christmas holiday winter Rudolph counting quantities memory listening patterns Nine reindeer",
+      "data-theme": "christmas|reindeer",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|quantities|listening|patterns"
+    },
+    "links": [
+      "products/santas-reindeer-flashlight-hunt.html"
+    ],
+    "category": "Counting & listening",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Find hidden reindeer with a flashlight in the snowy scene."
   }
 ]
-
