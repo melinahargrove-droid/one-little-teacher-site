@@ -2083,5 +2083,252 @@
     "priceLabel": "Free book companion",
     "status": "available",
     "alt": "Walter’s Shape Webs gameplay"
+  },
+  {
+    "page": "little-play",
+    "key": "snowman-bowling",
+    "title": "Snowman Bowling",
+    "summary": "Roll a snowball and count the snowmen that fell or stayed standing. Switch to comparing groups, building an equation, finding a missing number, or hopping on a number line.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "snow",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "counting|comparing"
+    },
+    "links": [
+      "products/snowman-bowling.html"
+    ],
+    "category": "Counting; comparing groups; early operations",
+    "priceLabel": "$4.99 USD",
+    "status": "available",
+    "alt": "Snowman Bowling gameplay",
+    "browseTags": {
+      "theme": [
+        "Snow"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Math"
+      ],
+      "skill": [
+        "Counting",
+        "comparing groups",
+        "early operations"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "penguin-plunge",
+    "title": "Penguin Plunge",
+    "summary": "Send penguins diving one at a time. Find an ordinal position from the flag, count splashes, or solve a Mystery Dive clue about the penguins’ places in line.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "penguins|snow",
+      "data-season": "winter",
+      "data-topic": "math",
+      "data-learning-skill": "number-order|counting|positional-language"
+    },
+    "links": [
+      "products/penguin-plunge.html"
+    ],
+    "category": "Ordinal numbers; counting; positional language",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "Penguin Plunge gameplay",
+    "browseTags": {
+      "theme": [
+        "Penguins",
+        "Snow"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Math"
+      ],
+      "skill": [
+        "Ordinal numbers",
+        "counting",
+        "positional language"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "snow-globe-switcheroo",
+    "title": "Snow Globe Switcheroo",
+    "summary": "Study a snowy scene, shake the globe, then brush away the frost and spot what was added, removed, or moved. Make a globe to play a mystery with your own scene.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "snow",
+      "data-season": "winter",
+      "data-topic": "science",
+      "data-learning-skill": "comparing|investigation"
+    },
+    "links": [
+      "products/snow-globe-switcheroo.html"
+    ],
+    "category": "Visual memory; observation; positional language",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "Snow Globe Switcheroo gameplay",
+    "browseTags": {
+      "theme": [
+        "Snow"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Science"
+      ],
+      "skill": [
+        "Visual memory",
+        "observation",
+        "positional language"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "the-little-snow-cone-shop",
+    "title": "The Little Snow Cone Shop",
+    "summary": "Mix two syrup colors in a snow cone, stir, and serve it to a winter visitor. Fill a specific order or experiment in Free Mix.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "cooking|snow",
+      "data-season": "winter",
+      "data-topic": "science",
+      "data-learning-skill": "color-matching"
+    },
+    "links": [
+      "products/the-little-snow-cone-shop.html"
+    ],
+    "category": "Color mixing; following directions",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Little Snow Cone Shop gameplay",
+    "browseTags": {
+      "theme": [
+        "Cooking",
+        "Snow"
+      ],
+      "season": [
+        "Winter"
+      ],
+      "topic": [
+        "Science"
+      ],
+      "skill": [
+        "Color mixing",
+        "following directions"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "the-case-of-the-missing-middle",
+    "title": "The Case of the Missing Middle",
+    "summary": "Look at the first and last story pictures, then choose the middle that explains what happened. Replay the story and put its pictures in order.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "sequencing|retelling"
+    },
+    "links": [
+      "products/the-case-of-the-missing-middle.html"
+    ],
+    "category": "Story sequencing; cause and effect",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Case of the Missing Middle gameplay",
+    "browseTags": {
+      "theme": [],
+      "season": [
+        "Any season"
+      ],
+      "topic": [
+        "Literacy"
+      ],
+      "skill": [
+        "Story sequencing",
+        "cause and effect"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "the-runaway-letters",
+    "title": "The Runaway Letters",
+    "summary": "Find the target letter in an illustrated scene. Add it to a collection and open its picture page to connect the letter with a word and a playful action.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "alphabet",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "letter-matching|listening"
+    },
+    "links": [
+      "products/the-runaway-letters.html"
+    ],
+    "category": "Letter identification; letter-to-word connections",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Runaway Letters gameplay",
+    "browseTags": {
+      "theme": [
+        "Alphabet"
+      ],
+      "season": [
+        "Any season"
+      ],
+      "topic": [
+        "Literacy"
+      ],
+      "skill": [
+        "Letter identification",
+        "letter-to-word connections"
+      ]
+    }
+  },
+  {
+    "page": "little-play",
+    "key": "the-very-bossy-camera",
+    "title": "The Very Bossy Camera",
+    "summary": "Listen to the camera’s directions, move animals or add props, then take a photo. The visual result lets children check whether they followed the directions.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "listening|positional-language"
+    },
+    "links": [
+      "products/the-very-bossy-camera.html"
+    ],
+    "category": "Listening comprehension; positional language",
+    "priceLabel": "$2.99 USD",
+    "status": "available",
+    "alt": "The Very Bossy Camera gameplay",
+    "browseTags": {
+      "theme": [],
+      "season": [
+        "Any season"
+      ],
+      "topic": [
+        "Literacy"
+      ],
+      "skill": [
+        "Listening comprehension",
+        "positional language"
+      ]
+    }
   }
 ]
+
