@@ -69,3 +69,13 @@ html:not([data-featured-ready]) .featured-row .card:nth-child(n+5){display:none}
 
 /* Exact-source gameplay; fit without cropping screenshot UI. */
 .card .cover.actual-playview{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;background:#fff;padding:10px;overflow:hidden}.card .cover.actual-playview img{width:100%;height:100%;object-fit:contain;display:block}.card.text-resource:not([hidden]):has(.actual-playview){display:block}.card.text-resource:has(.actual-playview) .card-copy{min-height:0}
+
+/* One consistent catalog frame for authentic gameplay, without cutting off controls. */
+#catalog-grid .cover, .seasonal-featured .card .cover {
+  display: grid; place-items: center; box-sizing: border-box;
+  width: 100%; height: auto; min-height: 0; aspect-ratio: 16 / 10;
+  padding: 8px; background: #fffaf4; overflow: hidden;
+}
+#catalog-grid .cover img, .seasonal-featured .card .cover img {
+  width: 100%; height: 100%; object-fit: contain; display: block;
+}

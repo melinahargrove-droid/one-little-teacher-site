@@ -22,12 +22,25 @@ function normalize(s) { return s.normalize('NFKD').replace(/[\u0300-\u036f]/g,''
 function featuredLimit() {
  return window.matchMedia('(min-width:1100px)').matches ? 4 : window.matchMedia('(min-width:760px)').matches ? 3 : window.matchMedia('(min-width:480px)').matches ? 2 : 1;
 }
+// Default ordering follows the season; explicit sorts still win.
+function featuredSeasonRank(card, month = new Date().getMonth()) {
+ const tokens = [...(card.dataset.season || '').split('|'), ...(card.dataset.theme || '').split('|')];
+ const has = v => tokens.includes(v);
+ const christmas = has('christmas');
+ if (month === 11 && christmas) return 0;
+ const seasons = ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'];
+ const active = seasons[month];
+ if (has(active) && !christmas) return 1;
+ if (!christmas && !['fall','winter','spring','summer'].some(has)) return 2;
+ return 3;
+}
 function updateResults() {
  const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
  const matches = cards.filter(card => (filter === 'all' || card.dataset.price === filter)
   && (supplementBrowser ? supplementBrowser.matches(card,words) : words.every(word => normalize(card.dataset.search).includes(word)))
   && facets.every(select => !select.value || (card.getAttribute(facetAttrs[select.dataset.facet]) || '').split('|').includes(select.value)));
  const ordered = [...cards];
+ if (sort?.value === 'recommended') ordered.sort((a,b)=>featuredSeasonRank(a)-featuredSeasonRank(b));
  const byTitle = (a,b) => a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);
  if (sort?.value === 'title') ordered.sort(byTitle);
  if (sort?.value === 'free') ordered.sort((a,b) => Number(a.dataset.price !== 'free') - Number(b.dataset.price !== 'free') || byTitle(a,b));
