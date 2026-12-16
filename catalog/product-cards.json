@@ -858,18 +858,22 @@
     "page": "little-play",
     "key": "triangle-detectives",
     "title": "Triangle Detectives",
-    "summary": "Look for straight sides, corners, and closed shapes.",
+    "summary": "Turn a triangle upside down. Is it still a triangle? Join Pip the fox to count sides, find corners, build a triangle and choose a missing side.",
     "attrs": {
-      "id": "triangle-detectives",
-      "data-grades": "prek k",
-      "data-price": "$2.99",
-      "data-skill": "math"
+      "data-price": "paid",
+      "data-search": "Triangle Detectives leaves shapes geometry triangle hunt build a triangle fix it corners straight sides gaps open closed compare sort rotate orientation shape attributes narrated fox fall autumn math preschool",
+      "data-theme": "leaves",
+      "data-season": "fall",
+      "data-topic": "math",
+      "data-learning-skill": "shapes"
     },
-    "links": [],
+    "links": [
+      "products/triangle-detectives.html"
+    ],
     "category": "Little Play",
-    "priceLabel": "Currently unavailable",
-    "status": "withdrawn-for-review",
-    "alt": "Illustrated game card for Triangle Detectives"
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Pip the fox welcomes children to Triangle Detectives."
   },
   {
     "page": "little-play",
@@ -1751,14 +1755,14 @@
     "page": "little-play",
     "key": "gingerbread-button-match",
     "title": "Gingerbread Button Match",
-    "summary": "Gingerbread Button Match christmas winter preschool math Look at the gingerbread friend’s nose and choose a candy button with the matching shape.",
+    "summary": "Match candy buttons to gingerbread noses, finish a repeating pattern or listen for a color and shape in a secret recipe.",
     "attrs": {
       "data-price": "paid",
-      "data-search": "Gingerbread Button Match christmas winter preschool math Look at the gingerbread friend’s nose and choose a candy button with the matching shape.",
+      "data-search": "Gingerbread Button Match christmas winter preschool math shapes matching gingerbread cookie bakery candy buttons shape recognition color sorting patterns AB AAB ABB ABC listening directions two clues secret recipe",
       "data-theme": "christmas",
       "data-season": "winter",
       "data-topic": "math",
-      "data-learning-skill": "matching|shapes"
+      "data-learning-skill": "matching|shapes|patterns"
     },
     "links": [
       "products/gingerbread-button-match.html"
@@ -1766,7 +1770,7 @@
     "category": "Math",
     "priceLabel": "$2.99",
     "status": "available",
-    "alt": "Gingerbread Button Match home screen with two play modes and a watercolor gingerbread friend."
+    "alt": "A watercolor gingerbread friend with a heart nose welcomes children to Gingerbread Button Match."
   },
   {
     "page": "little-play",
@@ -2372,5 +2376,341 @@
     "priceLabel": "$2.99",
     "status": "available",
     "alt": "Find hidden reindeer with a flashlight in the snowy scene."
+  },
+  {
+    "page": "little-play",
+    "key": "robby-forgot-his-dance",
+    "title": "Robby Forgot His Dance!",
+    "summary": "Follow Robby’s dance moves, then copy, repair or create a repeating routine.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "robots",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "patterns",
+      "data-search": "Robby Forgot His Dance! Follow Robby’s dance moves, then copy, repair or create a repeating routine. Repeating movement patterns patterns"
+    },
+    "links": [
+      "products/robby-forgot-his-dance.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$4.99",
+    "status": "available",
+    "alt": "Robby Forgot His Dance! cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-scarf-that-ate-the-school",
+    "title": "The Scarf That Ate the School",
+    "summary": "Keep the scarf growing by copying colors, filling gaps and making patterns of your own.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "school",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "patterns|shapes",
+      "data-search": "The Scarf That Ate the School Keep the scarf growing by copying colors, filling gaps and making patterns of your own. Copying and extending patterns patterns shapes"
+    },
+    "links": [
+      "products/the-scarf-that-ate-the-school.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$4.99",
+    "status": "available",
+    "alt": "The Scarf That Ate the School cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "tiptoe-past-the-giant",
+    "title": "Tiptoe Past the Giant",
+    "summary": "Count the moves as you tiptoe past the giant, then predict what comes next.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "counting|patterns",
+      "data-search": "Tiptoe Past the Giant Count the moves as you tiptoe past the giant, then predict what comes next. Counting in a movement pattern counting patterns"
+    },
+    "links": [
+      "products/tiptoe-past-the-giant.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Tiptoe Past the Giant cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "cannonball-hippos",
+    "title": "Cannonball, Hippos!",
+    "summary": "Count hippos as they splash into the pool or dive out of sight.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "counting|addition|one-less",
+      "data-search": "Cannonball, Hippos! Count hippos as they splash into the pool or dive out of sight. Counting, joining and taking away counting addition one-less"
+    },
+    "links": [
+      "products/cannonball-hippos.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$4.99",
+    "status": "available",
+    "alt": "Cannonball, Hippos! cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-dragons-hiccup-diner",
+    "title": "The Dragon’s Hiccup Diner",
+    "summary": "Put word parts and sounds together to help a hungry dragon at the diner.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "cooking",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "compound-words|phonological-awareness",
+      "data-search": "The Dragon’s Hiccup Diner Put word parts and sounds together to help a hungry dragon at the diner. Blending word parts and sounds compound-words phonological-awareness"
+    },
+    "links": [
+      "products/the-dragons-hiccup-diner.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$4.99",
+    "status": "available",
+    "alt": "The Dragon’s Hiccup Diner cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-last-sound-bus",
+    "title": "The Last Sound Bus",
+    "summary": "Listen to the first or last sound of a word before choosing who rides the bus.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "school",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "phonological-awareness|listening",
+      "data-search": "The Last Sound Bus Listen to the first or last sound of a word before choosing who rides the bus. Beginning and ending sounds phonological-awareness listening"
+    },
+    "links": [
+      "products/the-last-sound-bus.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Last Sound Bus cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "slime-time-rhymes",
+    "title": "Slime Time Rhymes",
+    "summary": "Listen for words that rhyme and pick the picture that belongs with them.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "rhyming|phonological-awareness",
+      "data-search": "Slime Time Rhymes Listen for words that rhyme and pick the picture that belongs with them. Hearing and making rhymes rhyming phonological-awareness"
+    },
+    "links": [
+      "products/slime-time-rhymes.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Slime Time Rhymes cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-sneaky-sign-painter",
+    "title": "The Sneaky Sign Painter",
+    "summary": "Find, match and paint the letters on the Sneaky Sign Painter’s signs.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "alphabet",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "letter-matching|letter-building",
+      "data-search": "The Sneaky Sign Painter Find, match and paint the letters on the Sneaky Sign Painter’s signs. Letters and their strokes letter-matching letter-building"
+    },
+    "links": [
+      "products/the-sneaky-sign-painter.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Sneaky Sign Painter cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "eddies-runaway-sandwich",
+    "title": "Eddie’s Runaway Sandwich",
+    "summary": "Use picture clues, a map key and position words to track Eddie’s sandwich.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "school",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "positional-language|listening",
+      "data-search": "Eddie’s Runaway Sandwich Use picture clues, a map key and position words to track Eddie’s sandwich. Reading maps and directions positional-language listening"
+    },
+    "links": [
+      "products/eddies-runaway-sandwich.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Eddie’s Runaway Sandwich cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-button-bandit",
+    "title": "The Button Bandit",
+    "summary": "Use clues about a button’s shape to rule out options and solve the mystery.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "shapes",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "shapes|problem-solving",
+      "data-search": "The Button Bandit Use clues about a button’s shape to rule out options and solve the mystery. Shape attributes and reasoning shapes problem-solving"
+    },
+    "links": [
+      "products/the-button-bandit.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Button Bandit cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "light-up-the-dance-floor",
+    "title": "Light Up the Dance Floor",
+    "summary": "Make an illustrated dance floor by copying lines, changing their direction and continuing tile patterns.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "shapes",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "patterns|shapes",
+      "data-search": "Light Up the Dance Floor Make an illustrated dance floor by copying lines, changing their direction and continuing tile patterns. Lines, orientation and patterns patterns shapes"
+    },
+    "links": [
+      "products/light-up-the-dance-floor.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Light Up the Dance Floor cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-hamper-that-says-no",
+    "title": "The Hamper That Says NO!",
+    "summary": "Try a sorting rule on the laundry and see which clothes the hamper will accept.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "math",
+      "data-learning-skill": "sorting|listening",
+      "data-search": "The Hamper That Says NO! Try a sorting rule on the laundry and see which clothes the hamper will accept. Testing a sorting rule sorting listening"
+    },
+    "links": [
+      "products/the-hamper-that-says-no.html"
+    ],
+    "category": "Math",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Hamper That Says NO! cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-case-of-the-mystery-shirt",
+    "title": "The Case of the Mystery Shirt",
+    "summary": "Look closely at stains, match clues and use the evidence to retell what happened.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "investigation|retelling",
+      "data-search": "The Case of the Mystery Shirt Look closely at stains, match clues and use the evidence to retell what happened. Using evidence and retelling investigation retelling"
+    },
+    "links": [
+      "products/the-case-of-the-mystery-shirt.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Case of the Mystery Shirt cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "wait-you-forgot-to-wash-it",
+    "title": "Wait! You Forgot to Wash It!",
+    "summary": "Spot a laundry mix-up, put the steps in order and predict what happens when a towel folds.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "literacy",
+      "data-learning-skill": "sequencing|problem-solving",
+      "data-search": "Wait! You Forgot to Wash It! Spot a laundry mix-up, put the steps in order and predict what happens when a towel folds. Sequencing familiar routines sequencing problem-solving"
+    },
+    "links": [
+      "products/wait-you-forgot-to-wash-it.html"
+    ],
+    "category": "Literacy",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Wait! You Forgot to Wash It! cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "will-it-stay-or-wash-away",
+    "title": "Will It Stay or Wash Away?",
+    "summary": "Predict what water or sunlight will change, then compare what happens in the lab.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "everyday-objects",
+      "data-season": "any-season",
+      "data-topic": "science",
+      "data-learning-skill": "investigation|comparing",
+      "data-search": "Will It Stay or Wash Away? Predict what water or sunlight will change, then compare what happens in the lab. Predicting and observing changes investigation comparing"
+    },
+    "links": [
+      "products/will-it-stay-or-wash-away.html"
+    ],
+    "category": "Science",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "Will It Stay or Wash Away? cover using illustrated artwork from the game"
+  },
+  {
+    "page": "little-play",
+    "key": "the-super-shirt-shop",
+    "title": "The Super Shirt Shop",
+    "summary": "Choose a feeling patch and a separate strength patch to help a character in a short story.",
+    "attrs": {
+      "data-price": "paid",
+      "data-theme": "feelings",
+      "data-season": "any-season",
+      "data-topic": "social-emotional",
+      "data-learning-skill": "feelings|problem-solving",
+      "data-search": "The Super Shirt Shop Choose a feeling patch and a separate strength patch to help a character in a short story. Feelings and self-expression feelings problem-solving"
+    },
+    "links": [
+      "products/the-super-shirt-shop.html"
+    ],
+    "category": "Social-emotional learning",
+    "priceLabel": "$2.99",
+    "status": "available",
+    "alt": "The Super Shirt Shop cover using illustrated artwork from the game"
   }
 ]

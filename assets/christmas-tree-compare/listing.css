@@ -1,0 +1,13 @@
+.gallery .main-image,.gallery .thumbnail img{aspect-ratio:16/9}
+.gallery .thumbnails{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gallery .thumbnail span{font-size:12px;overflow-wrap:anywhere}
+.intro h1,.intro .subtitle{text-wrap:balance}
+.purchase h2{font-size:21px}
+.intro,.fact,.step,.step p{overflow-wrap:anywhere}
+.step p{font-size:15px}
+.gallery-meta,.fact strong,.chip{font-size:13px}
+.facts,.purchase-link{font-size:15px}
+@media(min-width:801px) and (max-width:940px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.thumbnails{gap:5px}.gallery .thumbnail span{font-size:11px}.section-tabs{gap:14px}.intro h1{font-size:35px}}
+@media(max-width:400px){.section-tabs{gap:11px}.section-tabs button{font-size:11px}.fact{grid-template-columns:76px 1fr}}
+@media(min-width:801px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
