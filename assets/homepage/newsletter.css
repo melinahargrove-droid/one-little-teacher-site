@@ -12,6 +12,8 @@
 #newsletter .monday-row button,#newsletter .monday-alternate a{background:var(--navy);color:white;padding:12px 21px;border-radius:10px;border:0;font-weight:700;white-space:nowrap}
 #newsletter .monday-row button:hover,#newsletter .monday-alternate a:hover{background:#184f70}
 #newsletter #monday-note{font-size:14px;line-height:1.6;color:#465963;margin-top:12px}
+#newsletter #monday-note a{display:inline-block}
+/* Show the mail link until Netlify registers the form and removes data-netlify. */
 #newsletter form[data-netlify]{display:none}
 #newsletter form:not([data-netlify]) + .monday-alternate{display:none}
 #newsletter .monday-alternate a{display:inline-block;text-decoration:none;margin:0 6px 6px 0}
