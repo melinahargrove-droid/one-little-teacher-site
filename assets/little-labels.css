@@ -1,0 +1,45 @@
+*{box-sizing:border-box}body{margin:0;background:#fcf9f2;color:#183d5a;font:17px/1.5 "Trebuchet MS",system-ui,sans-serif}
+ main,header,footer{width:min(90%,996px);margin:auto}
+ header{display:flex;align-items:center;justify-content:space-between;padding:21px 0;border-bottom:1px solid #dfdfd8}
+ header img{width:min(43%,181px)}a{color:#22577c;text-underline-offset:4px;font-weight:bold}
+ header small{font-size:.84rem;color:#735425;background:#faedcd;padding:5px 12px;border-radius:15px}
+ main{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(22px,6vw,76px);padding:clamp(28px,7vh,75px) 0;align-items:center}
+ h1,h2{font-family:Georgia,serif;letter-spacing:-.045em;font-weight:400;margin:0}
+ h1{font-size:clamp(3rem,6.7vw,4.9rem);line-height:1.05}
+ .tag{color:#386858;text-transform:uppercase;font-size:.77rem;letter-spacing:.14em;font-weight:700;margin:0 0 10px}
+ .lead{font:1.37rem/1.4 Georgia,serif;max-width:34ch;margin:14px 0 25px}
+ .detail{margin:0;max-width:44ch;color:#415e70}
+ figure{position:relative;width:77%;background:#fff;border:3px solid #385e79;font-family:system-ui,sans-serif;outline:8px solid white;box-shadow:0 12px 27px #183d5a36;border-radius:10px;margin:35px auto 21px;text-align:center;transform:rotate(-3deg);padding:13px 8px 10px}
+ figure:before{content:"";display:block;position:absolute;top:-22px;left:33%;width:34%;height:30px;background:repeating-linear-gradient(135deg,#f5d990 0 5px,#f9e5ad 5px 9px);opacity:.92;transform:rotate(5deg)}
+ figure img{display:block;width:100%;height:clamp(92px,12vw,140px);object-fit:contain}
+ figcaption{line-height:1.15;font-size:1.55rem;font-weight:700;margin-top:5px;color:#1c3347}
+ figcaption span{display:block;font-size:1.05rem;font-weight:500;color:#365b74}
+ aside{padding:clamp(21px,3vw,37px);border-radius:24px;background:white;box-shadow:0 12px 40px #183d5a0d;border:1px solid #dce6ea}
+ h2{font-size:2rem;line-height:1.1}aside strong{font-family:Georgia,serif;font-weight:400;font-size:3.3rem;line-height:1.3;letter-spacing:-.04em}aside p{margin:6px 0 8px}
+ .offer{margin:21px 0 0;color:#865114;font-weight:bold;font-size:.91rem}
+ .reg{margin:0;color:#516878;font-size:1rem}
+ ul{margin:20px 0;padding:14px 0;border-block:1px solid #dce6ea;list-style:none}
+ li{padding:5px 0 5px 25px;position:relative;font-size:1rem}li:before{position:absolute;left:0;content:'✓';color:#38735e;font-weight:bold}
+ .note{background:#edf6f1;color:#315844;border-radius:14px;padding:13px 16px;font-size:.96rem}
+ footer{font-size:.9rem;color:#526a7c;padding:19px 0 28px;border-top:1px solid #dfdfd8;text-align:center}
+ @media(max-width:720px){main{grid-template-columns:1fr;max-width:480px}header{padding:12px 0}.lead{font-size:1.22rem;margin:12px 0 17px}figure{max-width:260px}header small{font-size:.75rem}body{font-size:16px}}
+header a{display:inline-flex;align-items:center}
+header img{width:min(45vw,205px);height:auto}
+header nav,footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px}
+header nav{font-size:.92rem;justify-content:flex-end;text-align:right}
+body{overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #a66220;outline-offset:4px}
+a:hover{color:#285744}
+aside small{font-size:.95rem}
+footer nav a,header nav a{display:inline-flex;align-items:center;min-height:40px}
+footer p{margin:5px auto 10px}
+footer p b{color:#183d5a}
+.policy{display:block;max-width:690px;padding:clamp(26px,5vw,52px) 0;line-height:1.65}
+.policy h1{font-size:clamp(2.35rem,5vw,3.6rem)}
+.policy h2{font-size:1.68rem;letter-spacing:-.025em;margin:1.3em 0 .35em}
+.policy p{margin:.6em 0}
+.policy .scope{font-size:1.08rem;color:#42596a;margin:18px 0 26px}
+.policy .tag{margin:0 0 10px}
+.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
+@media(max-width:720px){header nav{gap:0 12px}header nav a{font-size:.85rem}header{gap:12px}footer nav{gap:0 18px}main{padding-top:21px}figure{margin-top:28px}.policy{max-width:620px}}
+@media(max-width:440px){header nav a:first-child{display:none}aside{padding:20px}footer nav{display:grid;grid-template-columns:1fr 1fr;text-align:left;max-width:310px;margin:auto}footer nav a{justify-content:center}}
