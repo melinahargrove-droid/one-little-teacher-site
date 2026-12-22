@@ -1,0 +1,153 @@
+/* The homepage example is independent of the games, search and signup. */
+.ll-feature {
+  display: grid;
+  grid-template-areas: "copy example" "offer example";
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  column-gap: clamp(1.5rem, 5vw, 5rem);
+  margin-top: 1.75rem;
+  padding: clamp(2rem, 3.5vw, 3.5rem) clamp(2rem, 5.5vw, 5.5rem);
+  background: linear-gradient(106deg, #fffdf9 2%, #faf6ff 47%, #ebe4f4 98%);
+  border: 1px solid #ded5e9;
+  border-radius: 24px;
+  scroll-margin-top: 24px;
+}
+.ll-copy {grid-area: copy; align-self: end}
+.ll-copy .eyebrow {
+  margin: 0;
+  color: #695084;
+  font-size: clamp(.75rem, 1vw, .875rem);
+  letter-spacing: .1em;
+}
+.ll-copy h3 {
+  margin: .45rem 0 .9rem;
+  font: 400 clamp(2.8rem, 4.35vw, 4rem)/1.06 Georgia, serif;
+  letter-spacing: -.028em;
+}
+.ll-copy em {color: var(--rose)}
+.ll-copy p {
+  margin: 0;
+  font-size: clamp(1rem, 1.27vw, 1.16rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+  max-width: 48ch;
+}
+.ll-offer {grid-area: offer; align-self: start; margin-top: 1.45rem}
+.ll-offer a {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  padding: .95rem 1.5rem;
+  border-radius: 12px;
+  text-decoration: none;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.ll-offer a:hover {background: #24556f}
+.ll-offer a span {white-space: nowrap}
+.ll-offer p {font-size: .91rem; color: #4a5e70; margin: .55rem 0 0}
+.ll-example {
+  grid-area: example;
+  position: relative;
+  border: 0;
+  padding: 1.75rem 0 0;
+  margin: 0;
+  min-width: 0;
+  text-align: center;
+}
+.ll-example figure {
+  position: relative;
+  width: min(91%, 23rem);
+  margin: 0 auto;
+  border-radius: 12px;
+  outline: 7px solid #fff;
+  border: 3px solid #425f79;
+  padding: .85rem .75rem .68rem;
+  background: #fff;
+  box-shadow: 0 13px 28px #45305b2b;
+  transform: rotate(2deg);
+}
+.ll-example figure::before {
+  content: "";
+  position: absolute;
+  top: -1.25rem;
+  left: 34%;
+  width: 32%;
+  height: 1.7rem;
+  transform: rotate(-5deg);
+  background: repeating-linear-gradient(135deg, #f5d990 0 5px, #f9e5ad 5px 9px);
+  opacity: .92;
+}
+.ll-example img {
+  display: block;
+  margin: 0 auto;
+  width: 94%;
+  max-height: 8.75rem;
+  object-fit: contain;
+}
+.ll-example figcaption {
+  min-height: 2.04em;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-top: .3rem;
+  font: 700 clamp(1.35rem, 2vw, 1.75rem)/1.15 system-ui, sans-serif;
+  color: #1c3347;
+}
+#ll-both:checked ~ figure [lang="es"] {font-weight: 500; font-size: .72em; color: #365b74}
+#ll-english:checked ~ figure [lang="es"],
+#ll-spanish:checked ~ figure [lang="en"] {display: none}
+.ll-options {
+  display: inline-grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  width: min(100%, 19rem);
+  background: #fffc;
+  border: 1px solid #c8bbd6;
+  border-radius: 50px;
+  margin-top: 2rem;
+  padding: 4px;
+}
+.ll-options label {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  color: #513c68;
+  border-radius: 32px;
+  font-size: .9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ll-options label:hover {background: #eee7f5}
+#ll-english:checked ~ .ll-options [for="ll-english"],
+#ll-both:checked ~ .ll-options [for="ll-both"],
+#ll-spanish:checked ~ .ll-options [for="ll-spanish"] {background: #644d7c; color: white}
+#ll-english:focus-visible ~ .ll-options [for="ll-english"],
+#ll-both:focus-visible ~ .ll-options [for="ll-both"],
+#ll-spanish:focus-visible ~ .ll-options [for="ll-spanish"] {outline: 3px solid #a23c67; outline-offset: 2px}
+@media (max-width: 760px) {
+  .ll-feature {
+    padding: 1.75rem clamp(1.1rem, 5vw, 2.25rem);
+    grid-template-areas: "copy" "example" "offer";
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.3rem;
+    text-align: center;
+    background: linear-gradient(155deg, #fffdf9, #f5eefa 65%, #ebe4f4);
+  }
+  .ll-copy p {margin-inline: auto}
+  .ll-example figure {width: min(90%, 20rem)}
+  .ll-options {margin-top: 1.7rem}
+  .ll-offer {margin: 0}
+  .ll-offer a {width: min(100%, 19rem); padding-inline: .65rem}
+}
+@media (max-width: 359px) {
+  .ll-copy h3 {font-size: 2.35rem}
+  .ll-copy .eyebrow {font-size: .68rem}
+  .ll-offer a {font-size: .925rem}
+}
+@media (forced-colors: active) {
+  .ll-example input {position: static; width: auto; height: auto; clip: auto}
+  .ll-example figure {margin-top: 2rem}
+  .ll-options label {border: 1px solid ButtonText}
+}
