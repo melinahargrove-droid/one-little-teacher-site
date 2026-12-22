@@ -43,3 +43,14 @@ footer p b{color:#183d5a}
 .sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}
 @media(max-width:720px){header nav{gap:0 12px}header nav a{font-size:.85rem}header{gap:12px}footer nav{gap:0 18px}main{padding-top:21px}figure{margin-top:28px}.policy{max-width:620px}}
 @media(max-width:440px){header nav a:first-child{display:none}aside{padding:20px}footer nav{display:grid;grid-template-columns:1fr 1fr;text-align:left;max-width:310px;margin:auto}footer nav a{justify-content:center}}
+
+/* Little Labels purchase and returning customer links */
+.label-actions{display:grid;gap:10px}
+.label-actions a{display:flex;align-items:center;justify-content:center;gap:8px 14px;flex-wrap:wrap;padding:12px 16px;min-height:48px;border-radius:13px;text-align:center;text-decoration:none;line-height:1.35}
+.label-actions .label-buy{justify-content:space-between;background:#265e4f;color:#fff}
+.label-buy span{white-space:nowrap}
+.label-buy:hover{background:#144439}
+.label-login{background:#eff7fd;color:#1e527f;border:1px solid #bfd3e3}
+.label-login:hover{background:#e2f0fb;color:#173858}
+.label-help{margin:12px 0 0;font-size:.93rem;color:#415e70}
+@media(max-width:360px){.label-actions .label-buy{justify-content:center;gap:6px;padding-inline:10px}}
