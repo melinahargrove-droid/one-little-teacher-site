@@ -14,3 +14,6 @@
 /downloads/Five_Days_of_Winter_Preschool_Math.zip
   X-Robots-Tag: noindex
   Content-Disposition: attachment; filename="Five_Days_of_Winter_Preschool_Math.zip"
+/get/*
+  X-Robots-Tag: noindex
+  Referrer-Policy: no-referrer

@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Checkout and download | One Little Teacher</title>
+<script>
+  // Never let a link open a checkout or grant a download.
+  const pageURL = new URL(location.href);
+  const returning = pageURL.searchParams.get('return') === '1';
+  if (pageURL.search || pageURL.hash) history.replaceState(null, '', location.pathname);
+</script>
+<link rel="preload" href="/assets/cow-mix-up/fraunces.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:Fraunces;font-weight:700;font-display:swap;src:url('/assets/cow-mix-up/fraunces.woff') format('woff')}
+:root{--navy:#153958;--ink:#304e61;--red:#ad4140;--sage:#046f75;--cream:#f2f9fa;--line:#d2e6e9;--title:Fraunces,Georgia,serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:1.05rem/1.55 Arial,sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+button,a{touch-action:manipulation}a,.link{color:var(--sage);text-decoration:underline;text-underline-offset:4px;font-weight:700}
+button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.62}
+.link{background:none;padding:7px 0;border:none;line-height:1.5;text-align:left}
+.link:hover,a:hover{color:var(--red)}:focus-visible{outline:3px solid #b94e72;outline-offset:4px}
+h1,h2,p{margin:0}h1,h2{font:700 clamp(1.75rem,2.5vw,2.25rem)/1.1 var(--title);color:var(--navy);letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(3.1rem,5.5vw,4.5rem);line-height:1.04;margin:14px 0 17px}h1 span{display:block;color:var(--red)}
+.row{width:min(90%,1130px);margin:auto}
+header,footer{background:var(--cream)}header{border-bottom:1px solid var(--line)}
+header .row,footer .row,nav,.tools,.amount,.actions{display:flex;align-items:center;justify-content:space-between;gap:.7rem 1.2rem;flex-wrap:wrap}
+header .row{padding:20px 0}.brand{display:block;width:clamp(180px,17.3vw,230px);height:auto}
+header a,footer a{color:var(--navy)}footer{border-top:1px solid var(--line);font-size:.97rem}
+footer .row{padding:23px 0}nav{justify-content:flex-start}main.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,6.4vw,90px);padding:clamp(32px,5vw,84px) 0}
+.tag{font-size:.86rem;text-transform:uppercase;font-weight:bold;letter-spacing:.12em;color:var(--sage);display:flex;align-items:center;gap:.7rem}
+.tag:before{content:"";display:block;width:33px;height:2px;background:#d09b3d}
+.art{display:block;width:100%;max-width:470px;height:auto;margin-top:22px}
+.summary{font-size:1.08rem;max-width:42ch}.amount{padding:16px 0;margin-bottom:25px;border-block:1px solid var(--line);color:var(--navy);font-weight:bold}
+.amount strong{font:700 1.75rem var(--title);letter-spacing:-.03em}.amount small{font:700 .9rem Arial,sans-serif;letter-spacing:0}.tax{font-size:.94rem;color:#526670;font-weight:400}
+#intro,.notice{margin:14px 0 19px;overflow-wrap:anywhere}.notice{color:var(--sage);font-weight:700}
+label{display:block;color:var(--navy);font-weight:700;margin-bottom:6px}
+input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97;width:100%;border-radius:10px;min-height:50px;padding:10px 13px}
+#code{font-size:1.4rem;letter-spacing:.2em;font-variant-numeric:tabular-nums}
+.primary{display:flex;justify-content:center;align-items:center;border-radius:12px;color:white;background:var(--navy);width:100%;font-weight:700;line-height:1.35;padding:1rem;border:none;margin:16px 0 9px}
+.primary:enabled:hover{background:#245572}#download{background:var(--sage)}#download:enabled:hover{background:#04555b}
+.hint,#identity,.tools{font-size:.97rem;overflow-wrap:anywhere}#identity{font-weight:bold;color:var(--navy);margin-top:14px}#info,#error{overflow-wrap:anywhere}
+#info:not(:empty),#error:not(:empty){margin-top:14px;font-weight:700;color:var(--sage)}#error:not(:empty){color:var(--red)}
+.help{font-size:.95rem;padding-top:19px;border-top:1px solid var(--line);margin-top:24px;overflow-wrap:anywhere}.tools{margin-top:8px}
+.actions{margin-top:12px;gap:4px 16px}.support{color:var(--sage)}.skip{position:fixed;top:-200px;left:15px;padding:10px;background:white;z-index:10}.skip:focus{top:12px}
+@media(max-width:850px){main.row{grid-template-columns:minmax(0,1fr);max-width:545px;gap:25px;padding:28px 0 42px}.pack{display:grid;grid-template-columns:minmax(0,1fr) 31%;gap:6px 12px;align-items:center}.art{grid-area:1/2/3/3;margin:0;max-height:190px;object-fit:contain}.tag{font-size:.78rem;letter-spacing:.06em}.tag:before{display:none}.summary{grid-column:1/-1;font-size:1rem}h1{font-size:clamp(1.8rem,6.3vw,2.6rem);margin:0 0 5px}.amount{padding:13px 0;margin-bottom:19px}.amount strong{font-size:1.48rem}header .row{padding:14px 0}header a{font-size:.95rem}footer .row{justify-content:center}footer nav{justify-content:center}.help{margin-top:16px}}
+@media(max-width:465px){body{font-size:1rem}.brand{width:145px}.pack{grid-template-columns:minmax(0,1fr) 27%}.tag{font-size:.72rem}h1{font-size:clamp(1.55rem,6.9vw,2rem)}header a{font-size:.9rem}.tools{gap:3px 14px}.amount{font-size:.95rem;gap:5px 10px}.amount strong{font-size:1.35rem}main.row{gap:16px}.summary{font-size:.96rem}.art{width:126%;max-width:none;margin-left:-18%;position:relative;z-index:-1}#intro{margin:11px 0 15px}}
+.art{border-radius:16px;border:1px solid var(--line)}@media(max-width:465px){.art{width:100%;margin-left:0;z-index:auto}}
+</style>
+</head>
+<body>
+<a href="#access" class="skip">Skip to sign-in and download</a>
+<header><div class="row">
+  <a href="/"><img class="brand" src="/assets/homepage/olt-logo.png" width="1078" height="242" alt="One Little Teacher home"></a>
+  <a id="back" href="/little-play">Back to the game</a>
+</div></header>
+<main class="row">
+  <section class="pack" aria-labelledby="title">
+    <p class="tag">Little Play</p>
+    <h1 id="title">Your game</h1>
+    <p class="summary">A game for your classroom that works without the internet. You’ll download it as a ZIP file.</p>
+    <img class="art" id="art" width="1280" height="720" alt="" hidden>
+  </section>
+  <section id="access" aria-labelledby="heading" tabindex="-1">
+    <div class="amount" id="offer"><div>One classroom license<p class="tax">One-time purchase plus applicable tax</p></div><strong><span id="amount"></span> <small>USD</small></strong></div>
+    <h2 id="heading" tabindex="-1">One moment…</h2>
+    <p id="identity" hidden></p>
+    <p id="intro"></p>
+    <p id="availability" class="notice" hidden>New purchases are paused. If you already own this game, sign in to check your download.</p>
+    <noscript>Turn on JavaScript to sign in, check your purchase and download your game.</noscript>
+    <form id="emailForm" hidden>
+      <label for="email">Email address</label>
+      <input id="email" type="email" inputmode="email" required maxlength="254" autocomplete="email" autocapitalize="none" spellcheck="false">
+      <button id="send" class="primary" type="submit">Email me a code</button>
+      <p class="hint">Signing in won’t charge you.</p>
+    </form>
+    <form id="codeForm" hidden>
+      <label for="code">Sign-in code</label>
+      <input id="code" inputmode="numeric" autocomplete="one-time-code" required pattern="[0-9]{6,10}" minlength="6" maxlength="10" title="Enter the 6 to 10 digits in your email.">
+      <button class="primary" type="submit">Verify my code</button>
+      <div class="tools"><button id="again" type="button" class="link">Send another code</button><button id="change" type="button" class="link">Change email</button></div>
+    </form>
+    <div id="orders" hidden>
+      <button id="buy" class="primary" type="button" hidden>Continue to Paddle</button>
+      <button id="download" class="primary" type="button" hidden>Download the game</button>
+      <p id="print" class="hint" hidden>Open your downloads, extract the ZIP, then open the game in Chrome or Edge.</p>
+      <div class="actions">
+        <button id="check" class="link" type="button">Check purchase status</button>
+        <button id="out" class="link" type="button">Sign out</button>
+      </div>
+    </div>
+    <p id="info" role="status" aria-live="polite" aria-atomic="true"></p>
+    <p id="error" role="alert"></p>
+    <p class="help">Need help? <a class="support" href="mailto:support@onelittleteacher.com?subject=Game%20download">Contact One Little Teacher</a>.</p>
+  </section>
+</main>
+<footer><div class="row"><p>© 2026 One Little Teacher</p><nav aria-label="Footer">
+<a id="details" href="/little-play">Game details</a><a href="/privacy">Privacy</a><a href="/terms">Terms and refunds</a>
+</nav></div></footer>
+<script>
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const service = 'https://ctmqvbsjliinlddfolti.supabase.co';
+  const api = service + '/functions/v1/olt-store';
+  // The address names the game: /get/counting-crows
+  const game = (location.pathname.match(/^\/get\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/) || [])[1] || '';
+  let price = '';
+  const key = 'sb_publishable_AYbs6V2u0qPo-jLTkTFlBQ_1ps7DaZC';
+  const storageKey = 'olt.store.access';
+  const success = location.origin + '/get/' + game + '?return=1';
+  const emailIntro = 'Use your teacher email to buy this game or download a previous purchase. We’ll send you a sign-in code.';
+  let access = '', email = '', phase = '', working = false, ready = null;
+  let pollTimer, openTimer, tries = 0, waiting = returning, overlay = false, hasPaddle = false;
+  try { access = sessionStorage.getItem(storageKey) || ''; } catch {}
+  function session(token) {
+    access = token;
+    try {
+      if (token) sessionStorage.setItem(storageKey, token);
+      else sessionStorage.removeItem(storageKey);
+    } catch {}
+  }
+  function message(note='', warning='') {
+    $('info').textContent = note;
+    $('error').textContent = warning;
+  }
+  function show(id, visible) { $(id).hidden = !visible; }
+  function display(title, text, view) {
+    $('heading').textContent = title;
+    $('intro').textContent = text;
+    for (const id of ['emailForm','codeForm','orders']) show(id, view === id);
+    show('identity', view === 'orders' && !!email);
+    $('identity').textContent = view === 'orders' ? email : '';
+    show('availability', ready === false && view === 'emailForm');
+    show('offer', true);
+    for (const id of ['buy','download','print']) show(id, false);
+  }
+  function busy(flag) {
+    working = flag;
+    $('access').setAttribute('aria-busy', String(flag));
+    $('access').querySelectorAll('button,input').forEach(el => { el.disabled = flag; });
+  }
+  function signIn(note='') {
+    clearTimeout(pollTimer);
+    session('');
+    phase = '';
+    email = '';
+    $('email').value = '';
+    $('code').value = '';
+    display('Sign in with your email', waiting ? 'Use the email you signed in with before checkout. We’ll check for your purchase before offering payment.' : emailIntro, 'emailForm');
+    message(note);
+  }
+  function priorPurchase() {
+    display('Check your purchase', 'Please check the payment status before trying to pay again.', 'orders');
+    phase = '';
+  }
+  class Problem extends Error {}
+  class Expired extends Problem {}
+  async function request(url, body, bearer='') {
+    const headers = { apikey:key };
+    if (body) headers['Content-Type'] = 'application/json';
+    if (bearer) headers.Authorization = 'Bearer ' + bearer;
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 25000);
+    try {
+      const response = await fetch(url, {
+        method:body ? 'POST' : 'GET', headers, body:body ? JSON.stringify(body) : undefined,
+        redirect:'error', cache:'no-store', credentials:'omit', signal:controller.signal
+      });
+      if (response.status === 401 && bearer) throw new Expired('Your session ended. Please sign in again.');
+      if (!response.ok) {
+        const fault = await response.json().catch(() => ({}));
+        if (response.status === 429) throw new Problem('Please wait a minute and try again.');
+        if (url.startsWith(api) && typeof fault.error === 'string' && fault.error) throw new Problem(fault.error.slice(0,240));
+        if (url.endsWith('/verify')) throw new Problem('That code didn’t work. Enter the newest code or request another.');
+        if (url.endsWith('/otp')) throw new Problem('We couldn’t send a code. Check your email address and try again.');
+        throw new Problem('We couldn’t check your order. Please try again.');
+      }
+      return await response.json();
+    } finally { clearTimeout(timer); }
+  }
+  async function run(label, task) {
+    if (working || overlay) return;
+    clearTimeout(pollTimer);
+    busy(true);
+    message(label);
+    let focus;
+    try { focus = await task(); }
+    catch (e) {
+      if (e instanceof Expired) { signIn(e.message); focus='email'; }
+      else {
+        if (access) priorPurchase();
+        message('', e instanceof Problem ? e.message : 'We couldn’t connect. Check your connection and try again.');
+        if (!$('codeForm').hidden) focus = 'code';
+      }
+    } finally {
+      busy(false);
+      if (typeof focus === 'string' && $(focus)) $(focus).focus();
+    }
+  }
+  const command = action => request(api, {action,game}, access);
+  function present(data, auto=false) {
+    if (!data || typeof data.email !== 'string' || !data.email || (email && data.email.toLowerCase() !== email.toLowerCase()) || data.game !== game)
+      throw new Expired('Please sign in again to check the right account.');
+    email = data.email;
+    phase = data.state;
+    if (['new','pending','unavailable','refunded'].includes(phase)) ready = data.ready === true;
+    message();
+    const checking = phase === 'processing' || (waiting && phase === 'pending');
+    if (phase === 'paid') {
+      waiting = false;
+      display('Your game is ready!', 'Save a copy for your classroom. To download it again, come back here and sign in with this email.', 'orders');
+      show('offer', false);
+      show('download',true);
+      show('print',true);
+    } else if (checking) {
+      display('Confirming your payment', 'Hang on to your receipt. Please don’t pay again while we check with Paddle.', 'orders');
+      if (tries < 6) {
+        pollTimer = setTimeout(() => { tries++; refresh(true); }, [2200,3000,4500,6000,8000,10000][tries]);
+        message('We’ll check again in a moment.');
+      } else {
+        message('Still waiting for confirmation. Check again later or contact us with your receipt.');
+        if (phase === 'pending') waiting = false;
+      }
+    } else if (phase === 'refunded') {
+      waiting = false;
+      display('This purchase was refunded', 'Download access has ended. Contact us if you think this is a mistake.', 'orders');
+      show('offer', ready === true);
+      if (ready) { $('buy').textContent = 'Buy it again · ' + price; show('buy', true); }
+    } else if (ready && ['new','pending'].includes(phase) && !waiting) {
+      const pending = phase === 'pending';
+      display(pending ? 'Continue your checkout' : 'Ready to check out?', pending ?
+        'You have an unfinished order. If you already paid, check the purchase status first.' :
+        'Paddle will show your total before you pay. After payment, return here to download the game.', 'orders');
+      $('buy').textContent = (pending ? 'Resume Paddle checkout · ' : 'Continue to Paddle · ') + price;
+      show('buy', true);
+    } else if (waiting) {
+      priorPurchase();
+      message('We couldn’t confirm your payment yet. Use the same sign-in email as before checkout.');
+      if (data.state === 'new') waiting = false;
+    } else {
+      display('Checkout is unavailable', 'New purchases are paused. If you have a receipt, check your purchase status again or contact us.', 'orders');
+    }
+    if (auto && !checking && !$('info').textContent) message($('heading').textContent);
+  }
+  function refresh(auto=false) {
+    return run('Checking your purchase…', async () => {
+      present(await command('status'), auto);
+      return auto ? null : 'heading';
+    });
+  }
+  $('check').onclick = () => { tries = 0; refresh(); };
+  $('emailForm').onsubmit = event => {
+    event.preventDefault();
+    email = $('email').value.trim().toLowerCase();
+    sendCode();
+  };
+  function sendCode() {
+    run('Requesting a sign-in code…', async () => {
+      await request(service+'/auth/v1/otp', {email,create_user:true});
+      $('code').value = '';
+      display('Check your email', 'Enter the newest One Little Teacher code sent to '+email+'. The same sign-in is used for Little Labels and Little Attendance.', 'codeForm');
+      message('Look in your spam folder if you don’t see it.');
+      return 'code';
+    });
+  }
+  $('again').onclick = sendCode;
+  $('change').onclick = () => { signIn(); $('email').focus(); };
+  $('code').oninput = event => { event.target.value = event.target.value.replace(/\D/g,'').slice(0,10); };
+  $('codeForm').onsubmit = event => {
+    event.preventDefault();
+    run('Verifying your code…', async () => {
+      const token = $('code').value.trim();
+      if (!/^[0-9]{6,10}$/.test(token)) throw new Problem('Enter the digits from your sign-in email.');
+      const auth = await request(service+'/auth/v1/verify', {type:'email',email,token});
+      if (!auth?.access_token || typeof auth.access_token !== 'string') throw new Problem('Please request a new code.');
+      session(auth.access_token);
+      $('code').value = '';
+      $('email').value = '';
+      message('Checking your purchase…');
+      present(await command('status'));
+      return 'heading';
+    });
+  };
+  $('out').onclick = () => {
+    if (working || overlay) return;
+    const previous = access;
+    waiting = false;
+    signIn('You’re signed out on this tab.');
+    $('email').focus();
+    if (previous) fetch(service+'/auth/v1/logout?scope=local', {
+      method:'POST',credentials:'omit',redirect:'error',cache:'no-store',
+      headers:{apikey:key,Authorization:'Bearer '+previous}
+    }).catch(() => {});
+  };
+  $('download').onclick = () => {
+    if (!access || phase !== 'paid') return;
+    run('Preparing your download…', async () => {
+      const file = await command('download');
+      if (typeof file.url !== 'string' || !file.url.startsWith(service + '/storage/v1/object/sign/olt-paid-games/' + game + '/')) throw new Problem('We couldn’t prepare your download. Please try again.');
+      const a = document.createElement('a');
+      a.href = file.url;
+      a.download = file.name || '';
+      document.body.append(a);
+      a.click();
+      a.remove();
+      message('Your download has started. Check your browser’s downloads for ' + (file.name || 'the ZIP') + '.');
+    });
+  };
+  function paddleEvent(e) {
+    if (!overlay || !access) return;
+    if (e.name === 'checkout.loaded') { clearTimeout(openTimer); message('Finish checkout in the Paddle window.'); }
+    if (['checkout.completed','checkout.closed','checkout.error'].includes(e.name)) {
+      clearTimeout(openTimer);
+      overlay = false;
+      if (e.name === 'checkout.completed') { waiting = true; tries = 0; }
+      setTimeout(() => { if (access && !overlay) refresh(true); }, 250);
+    }
+  }
+  async function loadPaddle(clientToken) {
+    if (hasPaddle) return;
+    if (!window.Paddle) await new Promise((resolve,reject) => {
+      const script = document.createElement('script');
+      script.src = 'https://cdn.paddle.com/paddle/v2/paddle.js';
+      const fail = () => { script.remove(); reject(new Problem('Couldn’t load Paddle. Check your purchases before trying again.')); };
+      const timer = setTimeout(fail,16000);
+      script.onload = () => { clearTimeout(timer); resolve(); };
+      script.onerror = () => { clearTimeout(timer); fail(); };
+      document.head.append(script);
+    });
+    if (!window.Paddle) throw new Problem('Couldn’t load Paddle. Please try again.');
+    Paddle.Initialize({token:clientToken,eventCallback:paddleEvent});
+    hasPaddle = true;
+  }
+  $('buy').onclick = () => {
+    if (!ready || !access || !['new','pending','refunded'].includes(phase) || waiting) return;
+    run('Checking your order before opening Paddle…', async () => {
+      const data = await command(phase === 'pending' ? 'status' : 'start');
+      present(data);
+      if (phase !== 'pending' || !ready) return 'heading';
+      if (!/^txn_[a-z0-9]{26}$/.test(data.transactionId || '') || !/^live_[A-Za-z0-9_]+$/.test(data.clientToken || '') ||
+          new URL(location.href).searchParams.has('_ptxn')) throw new Problem('Checkout is unavailable. Please check your order.');
+      await loadPaddle(data.clientToken);
+      overlay = true;
+      try {
+        message('Opening Paddle…');
+        openTimer = setTimeout(() => {
+          if (!overlay) return;
+          overlay = false;
+          priorPurchase();
+          message('', 'Paddle is taking longer than expected. Please check your purchase status.');
+        }, 25000);
+        Paddle.Checkout.open({
+          transactionId:data.transactionId, customer:{email:data.email},
+          settings:{displayMode:'overlay',allowLogout:false,showAddDiscounts:false,successUrl:success}
+        });
+      } catch {
+        clearTimeout(openTimer);
+        overlay = false;
+        throw new Problem('Paddle couldn’t open. Please check your purchase status before trying again.');
+      }
+    });
+  };
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) location.reload();
+  });
+  function noGame() {
+    display('We couldn’t find that game', 'Please go back to Little Play and choose the game again.', '');
+    show('offer', false);
+    show('art', false);
+  }
+  async function begin() {
+    if (!game) return noGame();
+    $('back').href = $('details').href = '/products/' + game;
+    let info;
+    try { info = await request(api + '?game=' + game); }
+    catch (e) {
+      if (e instanceof Problem && /find that game/.test(e.message)) return noGame();
+      display('Please try again', 'We couldn’t load this game. Check your connection and refresh the page.', '');
+      show('offer', false);
+      return;
+    }
+    if (info.game !== game || typeof info.title !== 'string' || !Number.isInteger(info.cents)) return noGame();
+    ready = info.ready === true;
+    price = '$' + (info.cents / 100).toFixed(2);
+    $('title').textContent = info.title;
+    $('amount').textContent = price;
+    document.title = 'Checkout and download | ' + info.title + ' | One Little Teacher';
+    document.querySelector('.support').href = 'mailto:support@onelittleteacher.com?subject=' + encodeURIComponent(info.title);
+    if (/^\/assets\/[a-z0-9/._-]+$/.test(info.image || '')) { $('art').src = info.image; $('art').alt = info.title + ' gameplay'; show('art', true); }
+    if (access) { priorPurchase(); refresh(true); }
+    else signIn();
+  }
+  begin();
+})();
+</script>
+</body>
+</html>

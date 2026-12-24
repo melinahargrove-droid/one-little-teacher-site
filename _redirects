@@ -57,3 +57,6 @@
 /downloads/sky-color-studio.zip /products/sky-color-studio 302!
 /games/vegetable-soup.html /products/vegetable-soup 302!
 /games/vegetable-soup /products/vegetable-soup 302!
+
+# One checkout and download page for every Little Play game
+/get/* /get.html 200
