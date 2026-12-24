@@ -1,0 +1,24 @@
+@font-face{font-family:Nunito;src:url(/assets/little-pet/nunito.woff2);font-weight:200 1000;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/assets/little-pet/fraunces.woff2);font-weight:100 900;font-display:swap}
+body:has(#gate:not([hidden])){margin:0;background:#faf7ec}
+#gate{color:#164843;line-height:1.48;text-align:center;font:650 18px/1.45 Nunito,system-ui,sans-serif;padding:clamp(12px,6vh,62px) 20px}
+#gate *{box-sizing:border-box}
+#gate [hidden]{display:none!important}
+#gate .logo{width:min(205px,68vw);height:auto}
+#gate main{margin:4vh auto;display:grid;grid-template-columns:1fr 1.13fr;max-width:880px;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 18px 52px #12423819}
+#gate .scene{display:grid;place-items:center;background:#c0e4df url(/assets/little-pet/pond.webp) 30% center/cover;min-height:460px}
+#gate .scene img{width:83%;max-height:330px;object-fit:contain;filter:drop-shadow(0 13px 13px #16484347)}
+#gate .teacher{padding:clamp(22px,5vw,48px);align-self:center}
+#gate h1{margin:0;font:730 clamp(42px,6vw,64px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.04em}
+#gate .eyebrow{margin:0 0 8px;color:#98502e;letter-spacing:.15em;font-weight:900;font-size:13px}
+#gate label{display:block;text-align:left;font-size:16px}
+#gate :is(button,input){width:100%;padding:13px 15px;min-height:48px;font:inherit;border-radius:13px;margin:6px 0 10px}
+#gate input{border:2px solid #cee1d8;color:inherit}
+#gate button{border:none;cursor:pointer;background:#146251;color:#fff;font-weight:850}
+#gate button.light{color:#14564d;background:#e9f5ef}
+#gate button:disabled{opacity:.6;cursor:wait}
+#gate :focus-visible{outline:3px solid #d97a3b;outline-offset:2px}
+#gate footer{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;font-size:16px}
+#gate a{color:#12574c;text-underline-offset:3px}
+#gate small{display:block;margin-bottom:12px}
+@media(max-width:660px){#gate main{grid-template-columns:1fr;margin:2vh auto}#gate .scene{min-height:0;height:19vh}#gate .scene img{height:17vh}#gate .teacher{padding:22px}}
