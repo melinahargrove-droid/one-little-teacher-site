@@ -11,6 +11,7 @@ body:has(#gate:not([hidden])){margin:0;background:#faf7ec}
 #gate .teacher{padding:clamp(22px,5vw,48px);align-self:center}
 #gate h1{margin:0;font:730 clamp(42px,6vw,64px)/1.08 Fraunces,Georgia,serif;letter-spacing:-.04em}
 #gate .eyebrow{margin:0 0 8px;color:#98502e;letter-spacing:.15em;font-weight:900;font-size:13px}
+#gate #message{overflow-wrap:anywhere}
 #gate label{display:block;text-align:left;font-size:16px}
 #gate :is(button,input){width:100%;padding:13px 15px;min-height:48px;font:inherit;border-radius:13px;margin:6px 0 10px}
 #gate input{border:2px solid #cee1d8;color:inherit}
