@@ -23,11 +23,11 @@ function featuredLimit() {
  return window.matchMedia('(min-width:1100px)').matches ? 4 : window.matchMedia('(min-width:760px)').matches ? 3 : window.matchMedia('(min-width:480px)').matches ? 2 : 1;
 }
 // Default ordering follows the season; explicit sorts still win.
-function featuredSeasonRank(card, month = new Date().getMonth()) {
+function featuredSeasonRank(card, month = new Date().getMonth(), day = new Date().getDate()) {
  const tokens = [...(card.dataset.season || '').split('|'), ...(card.dataset.theme || '').split('|')];
  const has = v => tokens.includes(v);
  const christmas = has('christmas');
- if (month === 11 && christmas) return 0;
+ if (month === 11 && day <= 25 && christmas) return 0;
  const seasons = ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'];
  const active = seasons[month];
  if (has(active) && !christmas) return 1;
