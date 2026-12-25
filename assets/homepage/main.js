@@ -27,7 +27,7 @@ function featuredSeasonRank(card, month = new Date().getMonth(), day = new Date(
  const tokens = [...(card.dataset.season || '').split('|'), ...(card.dataset.theme || '').split('|')];
  const has = v => tokens.includes(v);
  const christmas = has('christmas');
- if (month === 11 && day <= 25 && christmas) return 0;
+ if (month === 11 && day <= 24 && christmas) return 0;
  const seasons = ['winter','winter','spring','spring','spring','summer','summer','summer','fall','fall','fall','winter'];
  const active = seasons[month];
  if (has(active) && !christmas) return 1;
