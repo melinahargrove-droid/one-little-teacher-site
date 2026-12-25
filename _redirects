@@ -60,3 +60,7 @@
 
 # One checkout and download page for every Little Play game
 /get/* /get.html 200
+
+# The new, bigger Vegetable Soup game
+/products/vegetable-soup /products/making-vegetable-soup 301!
+/products/vegetable-soup.html /products/making-vegetable-soup 301!
