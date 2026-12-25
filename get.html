@@ -127,9 +127,17 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     $('error').textContent = warning;
   }
   function show(id, visible) { $(id).hidden = !visible; }
+  // Printable packs use the same page, so say “pack” where a game page says “game”.
+  const pack = /^little-artists-/.test(game);
+  const words = text => pack ? text.replace(/Little Play and choose the game/,'the pack’s page and try').replace(/\bgame\b/g,'pack').replace(/\bGame\b/g,'Pack') : text;
+  if (pack) {
+    for (const id of ['back','title','availability','download','details']) $(id).textContent = words($(id).textContent);
+    document.querySelector('.summary').textContent = 'A printable pack for your classroom. You’ll download it as a ZIP file.';
+    $('print').textContent = 'Open your downloads, extract the ZIP, then open the PDF to print.';
+  }
   function display(title, text, view) {
-    $('heading').textContent = title;
-    $('intro').textContent = text;
+    $('heading').textContent = words(title);
+    $('intro').textContent = words(text);
     for (const id of ['emailForm','codeForm','orders']) show(id, view === id);
     show('identity', view === 'orders' && !!email);
     $('identity').textContent = view === 'orders' ? email : '';
@@ -389,7 +397,7 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     $('amount').textContent = price;
     document.title = 'Checkout and download | ' + info.title + ' | One Little Teacher';
     document.querySelector('.support').href = 'mailto:support@onelittleteacher.com?subject=' + encodeURIComponent(info.title);
-    if (/^\/assets\/[a-z0-9/._-]+$/.test(info.image || '')) { $('art').src = info.image; $('art').alt = info.title + ' gameplay'; show('art', true); }
+    if (/^\/assets\/[a-z0-9/._-]+$/.test(info.image || '')) { $('art').src = info.image; $('art').alt = info.title + (pack ? ' preview' : ' gameplay'); show('art', true); }
     if (access) { priorPurchase(); refresh(true); }
     else signIn();
   }
