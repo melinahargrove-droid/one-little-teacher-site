@@ -58,7 +58,7 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
 </div></header>
 <main class="row">
   <section class="pack" aria-labelledby="title">
-    <p class="tag">Little Play</p>
+    <p class="tag" id="line">Little Play</p>
     <h1 id="title">Your game</h1>
     <p class="summary">A game for your classroom that works without the internet. You’ll download it as a ZIP file.</p>
     <img class="art" id="art" width="1280" height="720" alt="" hidden>
@@ -133,6 +133,7 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
   if (pack) {
     for (const id of ['back','title','availability','download','details']) $(id).textContent = words($(id).textContent);
     document.querySelector('.summary').textContent = 'A printable pack for your classroom. You’ll download it as a ZIP file.';
+    $('line').textContent = 'Little Creations';
     $('print').textContent = 'Open your downloads, extract the ZIP, then open the PDF to print.';
   }
   function display(title, text, view) {
