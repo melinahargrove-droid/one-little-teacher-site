@@ -58,5 +58,8 @@
 /games/vegetable-soup.html /products/vegetable-soup 302!
 /games/vegetable-soup /products/vegetable-soup 302!
 
+# The shared printable checkout uses the little-artists prefix for PDF packs.
+/products/little-artists-look-what-i-read /products/look-what-i-read 301!
+
 # One checkout and download page for every Little Play game
 /get/* /get.html 200
