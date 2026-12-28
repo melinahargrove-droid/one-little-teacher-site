@@ -51,9 +51,7 @@
     .gameplay-preview video:focus-visible{outline:3px solid var(--rose);outline-offset:4px}
     .gameplay-preview .playback-help{margin:.8rem 0 0;font-size:14px}
     .gameplay-preview .playback-help a{text-underline-offset:3px}
-    .games{margin:6px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:38px;counter-reset:game}
-    .games li{position:relative;counter-increment:game;padding:17px 0 17px 34px;border-bottom:1px solid var(--border)}
-    .games li::before{content:counter(game,decimal-leading-zero);position:absolute;left:0;top:20px;font-size:12px;font-weight:700;color:var(--rose);letter-spacing:.04em}
+    .games{margin:8px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
     .games h3{font-size:21px}
     .games p,.step p{font-size:15px;color:var(--text);margin-top:5px}
     .list{max-width:810px}
@@ -76,8 +74,6 @@
       .gallery .thumbnail span{font-size:11px;padding:5px 2px}
       .gallery-meta{margin:7px 1px 9px}
       .games{grid-template-columns:1fr}
-      .games li{padding-block:14px}
-      .games li::before{top:17px}
       .section-tabs{justify-content:space-between;gap:14px}
       .section-tabs button{font-size:13px}
       .intro .lead{font-size:16px}
@@ -93,6 +89,43 @@
       .back{font-size:14px}
       .logo{width:155px}
     }
+    .upgrade{width:100%;padding:19px 22px;background:#eaf0e4;border:1px solid #d7e2cd;border-radius:14px;font-size:15px;color:#395743}
+    .upgrade h2{font-size:25px;margin-bottom:7px}
+    .upgrade .credit-terms{font-size:13px;margin:6px 0}
+    .upgrade a,.singles{color:var(--navy);font-size:14px;font-weight:bold;text-underline-offset:4px}
+    .upgrade a{display:inline-block;padding-top:5px}
+    .singles{display:block;text-align:center;padding:11px 0 1px}
+    .singles:hover,.upgrade a:hover,.game-option:hover span{color:#8a345a}
+    .game-option{display:grid;grid-template-columns:35% 1fr;align-items:center;gap:18px;padding-block:20px;height:100%;text-decoration:none}
+    .game-option img{display:block;width:100%;height:auto;border:1px solid var(--border);border-radius:10px}
+    .game-option span{color:var(--navy);font-size:14px;font-weight:700}
+    .game-option div>span{display:inline-block;margin-top:8px;text-decoration:underline;text-underline-offset:4px}
+    .game-option span[aria-hidden]{display:inline-block}
+    @media(min-width:801px){
+      .hero{row-gap:20px;grid-template-rows:auto 1fr}
+      .intro{grid-column:2;grid-row:1 / 3}
+      .upgrade{grid-column:1;grid-row:2}
+    }
+    @media(max-width:1000px){
+      .game-option{grid-template-columns:32% 1fr;gap:13px}
+      .games h3{font-size:20px}
+    }
+    @media(max-width:800px){
+      .intro .facts{margin-bottom:0}
+      .upgrade{padding:16px 18px}
+      .game-option{grid-template-columns:min(36%,190px) 1fr}
+    }
+    @media(max-width:460px){
+      .game-option{grid-template-columns:32% 1fr;align-items:start;gap:12px;padding-block:16px}
+      .game-option img{margin-top:3px}
+      .game-option p{font-size:14px;line-height:1.45}
+      .games h3{font-size:19px}
+      .game-option span,.singles,.upgrade a{font-size:13px}
+    }
+    .purchase .saved{color:var(--navy);font-size:14px;border-block-start:1px solid var(--border);padding-top:9px}
+    .saved a{font-weight:700}
+    #upgrade{scroll-margin-top:18px}
+    @media(max-width:415px){.purchase #ln-buy{grid-row:2}}
   </style>
 </head>
 <body>
@@ -148,9 +181,11 @@
             <p class="regular">Regular price $14.99 USD</p>
           </div>
           <a class="purchase-link" id="ln-buy" href="/get/little-names">Get all 10 games</a>
+          <p class="license saved">Own a Little Names game? <a href="#upgrade">See how your credit works</a>.</p>
           <p class="license">One-time purchase for all ten games. Sign in with your teacher email, check out through Paddle and download the ZIP. Your license covers one educator, their classroom assistants and substitutes.</p>
         </div>
         <a class="purchase-link sample" href="../games/who-let-a-duck-in-our-class.html">Play the free duck game</a>
+        <a class="singles" href="#games">Browse individual games · $2.99 each <span aria-hidden="true">↓</span></a>
         <div class="facts" aria-label="Collection details">
           <div class="fact"><strong>Included</strong><span>All ten games, including the free duck game, plus a two-page printable Quick Start guide.</span></div>
           <div class="fact"><strong>Name audio</strong><span>Add your own pronunciation clips for children to hear their names as they play.</span></div>
@@ -158,6 +193,12 @@
         </div>
       </div>
     </div>
+    <aside id="upgrade" class="upgrade" aria-labelledby="upgrade-title">
+      <h2 id="upgrade-title">Complete Your Bundle</h2>
+      <p>Sign in with the same email you used to buy individual Little Names games here. What you paid before tax comes off the current bundle price automatically.</p>
+      <p class="credit-terms">Credit never expires and can cover the full bundle price. Refunded games don’t count.</p>
+      <a href="/get/little-names">Check my price or download again <span aria-hidden="true">→</span></a>
+    </aside>
   </section>
   <section class="gameplay-preview" aria-labelledby="gameplay-preview-title">
     <h2 id="gameplay-preview-title">See how three games work</h2>
@@ -168,7 +209,7 @@
     </video>
     <p class="playback-help"><a href="../assets/little-names/gameplay-preview.mp4">Open the video</a> or <a href="#enlarge">browse the illustrations above</a>.</p>
   </section>
-  <section class="details" aria-label="About the collection">
+  <section class="details" id="games" tabindex="-1" aria-label="About the collection">
     <div class="section-tabs" role="tablist" aria-label="Product information">
       <button type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">All 10 games</button>
       <button type="button" role="tab" id="tab-included" aria-controls="panel-included" aria-selected="false" tabindex="-1">What’s included</button>
@@ -176,17 +217,18 @@
     </div>
     <div class="tab-panel" role="tabpanel" tabindex="0" id="panel-overview" aria-labelledby="tab-overview">
       <h2>What will your class play today?</h2>
+      <p>Pick a game to see it in action. All ten are included in Little Names. If you own the bundle, <a href="/get/little-names">download it again</a> without buying any games separately.</p>
       <ol class="games">
-        <li><h3>The Name-Eating Goat</h3><p>Find the name the goat nibbled and put back the missing letter.</p></li>
-        <li><h3>The Secret Knock Club</h3><p>Match the invitation to a name, then copy the knocks on the clubhouse door.</p></li>
-        <li><h3>Who Put My Name in the Wash?</h3><p>Hang the letter shirts from left to right to spell a name.</p></li>
-        <li><h3>Who Let a Duck in Our Class?</h3><p>Spot the duck’s pretend name among your classmates’ names.</p></li>
-        <li><h3>The Floor Is Applesauce!</h3><p>Count the spaces and build a bridge for Pip with the letters in one or two names.</p></li>
-        <li><h3>Who’s Behind the Curtain?</h3><p>Use letter clues to work out whose name is hiding behind the curtain.</p></li>
-        <li><h3>Don’t Wake the Dragon!</h3><p>Find your name on a treasure and freeze when the dragon peeks.</p></li>
-        <li><h3>That’s My Name!</h3><p>Watch for your name, then copy the monkey’s silly move.</p></li>
-        <li><h3>The Great Classroom Mix-Up!</h3><p>Match each item to the name on a cubby to help tidy the classroom.</p></li>
-        <li><h3>Someone Stole Our Names!</h3><p>Follow paw prints, recover the name tags and use picture clues to solve the mystery.</p></li>
+        <li><a href="/products/the-name-eating-goat" class="game-option"><img src="../assets/the-name-eating-goat/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>The Name-Eating Goat</h3><p>Find the name the goat nibbled and put back the missing letter.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/the-secret-knock-club" class="game-option"><img src="../assets/the-secret-knock-club/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>The Secret Knock Club</h3><p>Match the invitation to a name, then copy the knocks on the clubhouse door.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/who-put-my-name-in-the-wash" class="game-option"><img src="../assets/who-put-my-name-in-the-wash/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>Who Put My Name in the Wash?</h3><p>Hang the letter shirts from left to right to spell a name.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="../games/who-let-a-duck-in-our-class.html" class="game-option"><img src="../assets/little-names/view-4.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>Who Let a Duck in Our Class?</h3><p>Spot the duck’s pretend name among your classmates’ names.</p><span>Play free <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/the-floor-is-applesauce" class="game-option"><img src="../assets/the-floor-is-applesauce/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>The Floor Is Applesauce!</h3><p>Count the spaces and build a bridge for Pip with the letters in one or two names.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/whos-behind-the-curtain" class="game-option"><img src="../assets/whos-behind-the-curtain/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>Who’s Behind the Curtain?</h3><p>Use letter clues to work out whose name is hiding behind the curtain.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/dont-wake-the-dragon" class="game-option"><img src="../assets/dont-wake-the-dragon/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>Don’t Wake the Dragon!</h3><p>Find your name on a treasure and freeze when the dragon peeks.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/thats-my-name" class="game-option"><img src="../assets/thats-my-name/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>That’s My Name!</h3><p>Watch for your name, then copy the monkey’s silly move.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/the-great-classroom-mix-up" class="game-option"><img src="../assets/the-great-classroom-mix-up/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>The Great Classroom Mix-Up!</h3><p>Match each item to the name on a cubby to help tidy the classroom.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
+        <li><a href="/products/someone-stole-our-names" class="game-option"><img src="../assets/someone-stole-our-names/1.webp" alt="" width="1280" height="720" loading="lazy"><div><h3>Someone Stole Our Names!</h3><p>Follow paw prints, recover the name tags and use picture clues to solve the mystery.</p><span>View game · $2.99 <span aria-hidden="true">→</span></span></div></a></li>
       </ol>
     </div>
     <div class="tab-panel" role="tabpanel" tabindex="0" id="panel-included" aria-labelledby="tab-included" hidden>
@@ -224,5 +266,10 @@
     </div>
   </div>
 </dialog>
+<script>
+  document.querySelector('.singles').addEventListener('click', function () {
+    document.getElementById('tab-overview').click();
+  });
+</script>
 </body>
 </html>

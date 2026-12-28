@@ -48,6 +48,19 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
 @media(max-width:850px){main.row{grid-template-columns:minmax(0,1fr);max-width:545px;gap:25px;padding:28px 0 42px}.pack{display:grid;grid-template-columns:minmax(0,1fr) 31%;gap:6px 12px;align-items:center}.art{grid-area:1/2/3/3;margin:0;max-height:190px;object-fit:contain}.tag{font-size:.78rem;letter-spacing:.06em}.tag:before{display:none}.summary{grid-column:1/-1;font-size:1rem}h1{font-size:clamp(1.8rem,6.3vw,2.6rem);margin:0 0 5px}.amount{padding:13px 0;margin-bottom:19px}.amount strong{font-size:1.48rem}header .row{padding:14px 0}header a{font-size:.95rem}footer .row{justify-content:center}footer nav{justify-content:center}.help{margin-top:16px}}
 @media(max-width:465px){body{font-size:1rem}.brand{width:145px}.pack{grid-template-columns:minmax(0,1fr) 27%}.tag{font-size:.72rem}h1{font-size:clamp(1.55rem,6.9vw,2rem)}header a{font-size:.9rem}.tools{gap:3px 14px}.amount{font-size:.95rem;gap:5px 10px}.amount strong{font-size:1.35rem}main.row{gap:16px}.summary{font-size:.96rem}.art{width:126%;max-width:none;margin-left:-18%;position:relative;z-index:-1}#intro{margin:11px 0 15px}}
 .art{border-radius:16px;border:1px solid var(--line)}@media(max-width:465px){.art{width:100%;margin-left:0;z-index:auto}}
+.breakdown{padding:17px 19px;background:var(--cream);border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
+#info.announced{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.breakdown h3{font:700 1.33rem/1.2 var(--title);color:var(--navy);margin:0 0 8px}
+.breakdown dl{margin:0;font-variant-numeric:tabular-nums;font-size:1rem}
+.breakdown dl>div{display:flex;justify-content:space-between;align-items:baseline;gap:0 15px;flex-wrap:wrap}
+.breakdown dl>div+div{margin-top:5px}.breakdown dd{margin:0 0 0 auto;white-space:nowrap;font-weight:bold}
+.breakdown .deduct{color:var(--sage)}.breakdown .balance{padding-top:9px;border-top:1px solid #b9d6db;font-weight:700;color:var(--navy)}
+.breakdown .balance dd{font-size:1.19rem}.breakdown .tax,.breakdown .hint{margin-top:5px}
+#bundleOption{margin:19px 0 8px}#bundleOption a:not(.primary){display:inline-block;padding:10px 0 4px}
+#bundleOption a.primary{margin:13px 0 0;background:var(--sage);text-decoration:none;text-align:center}
+#bundleOption a.primary:hover{background:#04555b;color:#fff}#otherOrder{display:inline-block;padding:8px 0}
+#cancelOrder{display:block;margin:6px 0 0}#access[aria-busy="true"] #orders a{pointer-events:none}
+@media(max-width:465px){.breakdown{padding:13px}.breakdown dl{font-size:.96rem}.breakdown h3{font-size:1.19rem}.breakdown .balance dd{font-size:1.08rem}}
 </style>
 </head>
 <body>
@@ -83,9 +96,26 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
       <div class="tools"><button id="again" type="button" class="link">Send another code</button><button id="change" type="button" class="link">Change email</button></div>
     </form>
     <div id="orders" hidden>
+      <section id="bundleQuote" class="breakdown" aria-labelledby="quoteTitle" hidden>
+        <h3 id="quoteTitle">Your bundle price</h3>
+        <dl>
+          <div><dt>Bundle price</dt><dd id="bundleList"></dd></div>
+          <div class="deduct"><dt id="creditLabel"></dt><dd id="bundleCredit"></dd></div>
+          <div id="waiverRow" class="deduct" hidden><dt>Remaining balance waived</dt><dd id="waived"></dd></div>
+          <div class="balance"><dt>Due today</dt><dd id="bundleDue"></dd></div>
+        </dl>
+        <p class="tax" id="bundleTax">One-time purchase plus applicable tax</p>
+      </section>
+      <a id="otherOrder" hidden>Check your unfinished checkout</a>
       <button id="buy" class="primary" type="button" hidden>Continue to Paddle</button>
+      <button id="cancelOrder" class="link" type="button" hidden>Cancel unfinished checkout</button>
       <button id="download" class="primary" type="button" hidden>Download the game</button>
       <p id="print" class="hint" hidden>Open your downloads, extract the ZIP, then open the game in Chrome or Edge.</p>
+      <section id="bundleOption" class="breakdown" aria-labelledby="optionTitle" hidden>
+        <h3 id="optionTitle"></h3>
+        <p class="hint" id="optionText"></p>
+        <a id="bundleLink"></a>
+      </section>
       <div class="actions">
         <button id="check" class="link" type="button">Check purchase status</button>
         <button id="out" class="link" type="button">Sign out</button>
@@ -107,7 +137,10 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
   const api = service + '/functions/v1/olt-store';
   // The address names the game: /get/counting-crows
   const game = (location.pathname.match(/^\/get\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/) || [])[1] || '';
-  let price = '';
+  const money = cents => '$' + (cents / 100).toFixed(2);
+  const validCents = n => Number.isSafeInteger(n) && n >= 0;
+  const validSlug = slug => typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug);
+  let listCents = 0, quoted = null;
   const key = 'sb_publishable_AYbs6V2u0qPo-jLTkTFlBQ_1ps7DaZC';
   const storageKey = 'olt.store.access';
   const success = location.origin + '/get/' + game + '?return=1';
@@ -123,6 +156,7 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     } catch {}
   }
   function message(note='', warning='') {
+    $('info').classList.toggle('announced', !!note && note === $('heading').textContent);
     $('info').textContent = note;
     $('error').textContent = warning;
   }
@@ -136,6 +170,16 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     $('line').textContent = 'Little Creations';
     $('print').textContent = 'Open your downloads, extract the ZIP, then open the PDF to print.';
   }
+  let bundlePage = false;
+  function describeBundle() {
+    bundlePage = true;
+    $('back').textContent = 'Back to the bundle';
+    $('details').textContent = 'Bundle details';
+    $('line').textContent = 'Little Play · Game bundle';
+    document.querySelector('.summary').textContent = 'Download the games together in one ZIP and play offline in your classroom.';
+    $('print').textContent = 'Extract the ZIP in your downloads. Open the bundle in Chrome or Edge and choose a game.';
+    $('availability').textContent = 'New purchases are paused. If you already own the bundle, sign in to check your download.';
+  }
   function display(title, text, view) {
     $('heading').textContent = words(title);
     $('intro').textContent = words(text);
@@ -144,7 +188,14 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     $('identity').textContent = view === 'orders' ? email : '';
     show('availability', ready === false && view === 'emailForm');
     show('offer', true);
-    for (const id of ['buy','download','print']) show(id, false);
+    for (const id of ['buy','download','print','bundleQuote','bundleOption','otherOrder','cancelOrder','waiverRow']) show(id, false);
+    // A fresh response must supply any account-specific totals and links.
+    quoted = null;
+    $('amount').textContent = money(listCents);
+    $('buy').textContent = 'Continue to Paddle';
+    $('download').textContent = words('Download the game');
+    for (const id of ['bundleList','creditLabel','bundleCredit','bundleDue','waived','optionTitle','optionText','bundleLink']) $(id).textContent = '';
+    for (const id of ['bundleLink','otherOrder']) $(id).removeAttribute('href');
   }
   function busy(flag) {
     working = flag;
@@ -158,7 +209,8 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     email = '';
     $('email').value = '';
     $('code').value = '';
-    display('Sign in with your email', waiting ? 'Use the email you signed in with before checkout. We’ll check for your purchase before offering payment.' : emailIntro, 'emailForm');
+    const prompt = bundlePage ? 'Use the same teacher email you used for earlier purchases. We’ll send you a sign-in code so you can check your price or download the bundle again.' : emailIntro;
+    display('Sign in with your email', waiting ? 'Use the email you signed in with before checkout. We’ll check for your purchase before offering payment.' : prompt, 'emailForm');
     message(note);
   }
   function priorPurchase() {
@@ -209,18 +261,75 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
       if (typeof focus === 'string' && $(focus)) $(focus).focus();
     }
   }
-  const command = action => request(api, {action,game}, access);
+  function command(action) {
+    const body = {action, game};
+    if (action === 'start' && validCents(quoted)) body.quoted = quoted;
+    return request(api, body, access);
+  }
+  function getBundle(b) {
+    if (b == null) return null;
+    if (!validSlug(b.slug) || !b.title || typeof b.title !== 'string' || typeof b.owned !== 'boolean' ||
+        ![b.cents,b.credit,b.due,b.count].every(validCents) || b.due > b.cents)
+      throw new Problem('Please check your purchase status to refresh the bundle price.');
+    return b;
+  }
+  function showQuote(b, due) {
+    show('offer', false);
+    $('quoteTitle').textContent = b.credit ? 'Your savings' : 'Your order';
+    $('bundleList').textContent = money(b.cents);
+    $('creditLabel').textContent = 'Credit for ' + b.count + (b.count === 1 ? ' game' : ' games');
+    $('bundleCredit').textContent = (b.credit ? '−' : '') + money(Math.min(b.credit, b.cents));
+    const waived = due === 0 ? b.cents - b.credit : 0;
+    if (waived > 0) {
+      show('waiverRow', true);
+      $('waived').textContent = '−' + money(waived);
+    }
+    $('bundleDue').textContent = money(due) + ' USD';
+    show('bundleTax', due > 0);
+    show('bundleQuote', true);
+  }
+  function offerBundle(b, phase) {
+    const owned = b.owned || b.due === 0, upgrade = phase === 'upgrade', paid = phase === 'paid';
+    const link = $('bundleLink');
+    link.href = '/get/' + b.slug;
+    link.className = upgrade ? 'primary' : '';
+    $('optionTitle').textContent = owned ? 'You own ' + b.title : b.title;
+    if (owned) {
+      $('optionText').textContent = b.owned ? 'This game is included in your bundle.' : 'Your previous purchases cover the full bundle price.';
+      link.textContent = 'Go to your bundle download';
+    } else {
+      const credit = b.credit ? 'Your ' + money(b.credit) + ' credit brings the bundle to ' : 'The bundle costs ';
+      $('optionText').textContent = credit + money(b.due) + ' USD' + (b.due ? ' before applicable tax.' : '.') +
+        (paid || upgrade ? '' : ' If you buy this game first, its price will count toward the bundle.');
+      link.textContent = (b.credit ? 'Complete Your Bundle' : 'View the bundle') + ' · ' + money(b.due);
+    }
+    show('bundleOption', true);
+  }
   function present(data, auto=false) {
     if (!data || typeof data.email !== 'string' || !data.email || (email && data.email.toLowerCase() !== email.toLowerCase()) || data.game !== game)
       throw new Expired('Please sign in again to check the right account.');
     email = data.email;
     phase = data.state;
-    if (['new','pending','unavailable','refunded'].includes(phase)) ready = data.ready === true;
+    const b = getBundle(data.bundle);
+    const isBundle = b && b.slug === game;
+    const separate = b && !isBundle;
+    if (isBundle && !bundlePage) describeBundle();
+    const due = data.due ?? (isBundle ? b.due : listCents);
+    if (!validCents(due)) throw new Problem('Please check your purchase status to refresh the price.');
+    const price = money(due);
+    if (['new','pending','unavailable','refunded','upgrade','other_pending'].includes(phase)) ready = data.ready === true;
     message();
     const checking = phase === 'processing' || (waiting && phase === 'pending');
     if (phase === 'paid') {
       waiting = false;
-      display('Your game is ready!', 'Save a copy for your classroom. To download it again, come back here and sign in with this email.', 'orders');
+      const included = separate && b.owned;
+      const covered = isBundle && b.credit > 0 && b.due === 0 && (!b.owned || b.credit >= b.cents || b.waived > 0);
+      display(isBundle ? 'Your bundle is ready!' : 'Your game is ready!',
+        (included ? 'You already own this game through ' + b.title + '. ' :
+          covered ? 'Your previous purchases give you access at no extra charge. ' : '') +
+        'Save a copy for your classroom. You can download it again with the same email.', 'orders');
+      if (isBundle) $('download').textContent = 'Download the bundle';
+      if (covered) showQuote(b, 0);
       show('offer', false);
       show('download',true);
       show('print',true);
@@ -233,6 +342,23 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
         message('Still waiting for confirmation. Check again later or contact us with your receipt.');
         if (phase === 'pending') waiting = false;
       }
+    } else if (phase === 'pending' && data.stale) {
+      waiting = false;
+      display('Your credit changed', 'Cancel this unfinished checkout to calculate a new price before you pay.', 'orders');
+      show('offer', false);
+    } else if (phase === 'other_pending') {
+      waiting = false;
+      display('Check your other order first', 'There’s an unfinished checkout in this collection. You can check its status, resume it or cancel it before you choose a different game.', 'orders');
+      show('offer', false);
+      if (validSlug(data.other) && data.other !== game) {
+        $('otherOrder').href = '/get/' + data.other;
+        show('otherOrder', true);
+      }
+    } else if (phase === 'upgrade' && separate) {
+      waiting = false;
+      display('Complete Your Bundle', b.due === 0 || b.owned ? 'You can get this game with your bundle.' :
+        'The bundle includes this game. Your credit makes the full collection the better deal.', 'orders');
+      show('offer', false);
     } else if (phase === 'refunded') {
       waiting = false;
       display('This purchase was refunded', 'Download access has ended. Contact us if you think this is a mistake.', 'orders');
@@ -240,9 +366,11 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
       if (ready) { $('buy').textContent = 'Buy it again · ' + price; show('buy', true); }
     } else if (ready && ['new','pending'].includes(phase) && !waiting) {
       const pending = phase === 'pending';
-      display(pending ? 'Continue your checkout' : 'Ready to check out?', pending ?
+      const completing = isBundle && b.credit > 0;
+      display(pending ? 'Continue your checkout' : completing ? 'Complete Your Bundle' : 'Ready to check out?', pending ?
         'You have an unfinished order. If you already paid, check the purchase status first.' :
-        'Paddle will show your total before you pay. After payment, return here to download the game.', 'orders');
+        completing ? 'Your previous game purchases count toward this bundle. Paddle will show your final total before you pay.' :
+        'Paddle will show your total before you pay. After payment, return here to download the ' + (isBundle ? 'bundle.' : 'game.'), 'orders');
       $('buy').textContent = (pending ? 'Resume Paddle checkout · ' : 'Continue to Paddle · ') + price;
       show('buy', true);
     } else if (waiting) {
@@ -252,6 +380,15 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     } else {
       display('Checkout is unavailable', 'New purchases are paused. If you have a receipt, check your purchase status again or contact us.', 'orders');
     }
+    if (b && phase === 'pending' && !waiting) show('cancelOrder', true);
+    if (!$('buy').hidden) {
+      if (due === 0 || (separate && b.owned)) throw new Problem('Please check your purchase status before paying.');
+      if (validCents(data.due) || isBundle) quoted = due;
+      $('amount').textContent = price;
+      if (isBundle) showQuote(b, due);
+    }
+    if (separate && (['paid','upgrade'].includes(phase) || !$('buy').hidden))
+      offerBundle(b, phase);
     if (auto && !checking && !$('info').textContent) message($('heading').textContent);
   }
   function refresh(auto=false) {
@@ -261,6 +398,16 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     });
   }
   $('check').onclick = () => { tries = 0; refresh(); };
+  $('cancelOrder').onclick = () => {
+    if (!access || phase !== 'pending' || waiting) return;
+    run('Checking the unfinished checkout…', async () => {
+      const result = await command('cancel');
+      tries = 0;
+      present(result);
+      if (['new','refunded','upgrade'].includes(phase)) message('Your unfinished checkout was canceled.');
+      return 'heading';
+    });
+  };
   $('emailForm').onsubmit = event => {
     event.preventDefault();
     email = $('email').value.trim().toLowerCase();
@@ -346,9 +493,14 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
   $('buy').onclick = () => {
     if (!ready || !access || !['new','pending','refunded'].includes(phase) || waiting) return;
     run('Checking your order before opening Paddle…', async () => {
+      const before = quoted;
       const data = await command(phase === 'pending' ? 'status' : 'start');
       present(data);
-      if (phase !== 'pending' || !ready) return 'heading';
+      if (before !== null && quoted !== null && before !== quoted) {
+        message('Your total has changed. Review the new amount before continuing.');
+        return 'heading';
+      }
+      if (phase !== 'pending' || !ready || waiting || $('buy').hidden) return 'heading';
       if (!/^txn_[a-z0-9]{26}$/.test(data.transactionId || '') || !/^live_[A-Za-z0-9_]+$/.test(data.clientToken || '') ||
           new URL(location.href).searchParams.has('_ptxn')) throw new Problem('Checkout is unavailable. Please check your order.');
       await loadPaddle(data.clientToken);
@@ -393,9 +545,10 @@ input{display:block;color:var(--navy);background:#fff;border:1.5px solid #768c97
     }
     if (info.game !== game || typeof info.title !== 'string' || !Number.isInteger(info.cents)) return noGame();
     ready = info.ready === true;
-    price = '$' + (info.cents / 100).toFixed(2);
+    if (game === 'little-names' || game === 'how-long-how-tall' || info.bundle?.slug === game) describeBundle();
+    listCents = info.cents;
     $('title').textContent = info.title;
-    $('amount').textContent = price;
+    $('amount').textContent = money(listCents);
     document.title = 'Checkout and download | ' + info.title + ' | One Little Teacher';
     document.querySelector('.support').href = 'mailto:support@onelittleteacher.com?subject=' + encodeURIComponent(info.title);
     if (/^\/assets\/[a-z0-9/._-]+$/.test(info.image || '')) { $('art').src = info.image; $('art').alt = info.title + (pack ? ' preview' : ' gameplay'); show('art', true); }
