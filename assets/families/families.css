@@ -31,7 +31,7 @@ header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;tex
 .family-activities li{display:flex;align-items:center;gap:16px;margin-top:14px;line-height:1.45}
 .family-activities li img{flex:0 0 64px;width:64px;height:64px;mix-blend-mode:multiply}
 .family-activities li strong{display:block;margin:0 0 3px;color:#186b5b;font-size:1.0625rem}
-.family-paper{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:clamp(18px,2.3vw,34px);align-items:center;align-self:stretch;background:#e6f2eb;border:1px solid #d5e6db;border-radius:24px;padding:clamp(22px,2.5vw,38px)}
+.family-paper{display:grid;align-items:center;align-self:stretch;min-width:0;background:#e6f2eb;border:1px solid #d5e6db;border-radius:24px;padding:clamp(22px,2.5vw,38px)}
 .family-paper h2{text-wrap:balance}
 .family-paper p{font-size:1rem}
 .family-paper .eyebrow{color:#196450}
@@ -48,7 +48,7 @@ header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;tex
   .family-links{gap:9px;align-items:flex-start;flex-direction:column}
   .family-scene{object-position:36% 48%}
   .family-more{gap:28px}
-  .family-paper{grid-template-columns:minmax(0,35%) minmax(0,1fr);gap:18px;padding:22px}
+  .family-paper{padding:22px}
 }
 @media(max-width:900px){
   .family-feature{padding:6px 5% 36px}
@@ -60,7 +60,7 @@ header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;tex
   .family-banner:before{display:none}
   .family-links{justify-content:center}
   .family-more{grid-template-columns:1fr;padding:36px 5%;gap:32px}
-  .family-paper{grid-template-columns:minmax(0,34%) minmax(0,1fr);padding:30px;gap:32px}
+  .family-paper{padding:30px}
   .family-help{width:90%}
 }
 @media(max-width:540px){
@@ -71,7 +71,7 @@ header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;tex
   .family-links a{width:100%}
   .family-activities li{gap:12px}
   .family-activities li img{width:54px;height:54px;flex-basis:54px}
-  .family-paper{grid-template-columns:1fr;text-align:center;gap:23px;padding:26px 21px}
+  .family-paper{padding:26px 21px}
   .family-sample{width:49%;max-width:164px;margin:0 auto}
   .family-paper h2{font-size:1.9rem}
   .family-help summary{font-size:1.03rem}
@@ -83,3 +83,34 @@ header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;tex
 }
 .family-copy .family-note{margin:12px 0 0;font-size:.94rem;color:#405969}
 #catalog-grid > .card .cover.family-cover img{object-fit:cover;object-position:84% center;border-radius:8px}
+
+
+/* Two equal language choices, with each guide below its matching activity link. */
+.family-feature .family-languages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 10px;max-width:420px;align-items:stretch}
+.family-languages .family-go{gap:7px;padding:10px 5px}
+.family-languages .family-guide{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;line-height:1.35;font-size:.95rem;font-weight:700;color:var(--navy);text-wrap:balance}
+.family-languages .family-guide:hover{color:var(--rose)}
+.family-copy .family-languages+.family-note{margin-top:3px}
+.family-copy:has(.family-languages) .family-summary{margin-block:14px 17px}
+@media(max-width:900px){.family-feature .family-languages{margin-inline:auto}}
+@media(min-width:901px) and (max-width:1040px),(max-width:431px){
+  .family-languages .family-go svg{display:none}
+  .family-languages .family-guide{font-size:.9rem}
+}
+@media(max-width:370px){
+  .family-feature .family-languages{gap:3px 6px}
+  .family-languages .family-go{font-size:.95rem;line-height:1.25;text-wrap:balance}
+}
+
+/* The checked radio controls the preview, description and download as a unit. */
+.family-picker{min-width:0;text-align:center;border:0;padding:0;margin:0;position:relative}
+.family-picker label{display:inline-flex;align-items:center;justify-content:center;vertical-align:top;cursor:pointer;min-height:44px;width:44%;max-width:128px;padding:7px 4px;border-radius:12px;border:1px solid #abcfc1;color:#165747;background:white;font-weight:700;font-size:1rem}
+.family-picker label:hover{border-color:#16624f}
+.family-picker input:checked+label{background:#17614e;border-color:#17614e;color:white}
+.family-picker input:focus-visible+label{outline:3px solid #a23c67;outline-offset:3px}
+.family-sheet{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:clamp(18px,2.3vw,34px);align-items:center;text-align:left;margin-top:22px}
+#guide-es:checked~#paper-en,#guide-en:checked~#paper-es{display:none}
+@media(max-width:1179px) and (min-width:901px){.family-sheet{grid-template-columns:minmax(0,35%) minmax(0,1fr);gap:18px}}
+@media(max-width:900px){.family-sheet{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:32px}}
+@media(max-width:540px){.family-sheet{grid-template-columns:minmax(0,1fr);text-align:center;gap:23px}}
+@media print{.family-picker label,.family-page .family-feature .family-languages{display:none}}

@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Animal friends ride a yellow school bus to kindergarten.">
 <meta name="twitter:card" content="summary_large_image">
 <link href="/assets/homepage/style.css?v=december-seasonal-cards-1" rel="stylesheet">
-<link rel="stylesheet" href="/assets/families/families.css?v=1">
+<link rel="stylesheet" href="/assets/families/families.css?v=2">
 </head>
 <body class="family-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -29,10 +29,12 @@
     <div class="family-copy">
       <p class="eyebrow">Free for Families</p>
       <h1 id="family-title" class="family-title">On My Way to<br> <em>Kindergarten!</em></h1>
-      <p class="family-summary">Practice letters, counting and more in 5 to 10 minutes a day. Follow the eight-week summer plan or pick a favorite skill.</p>
-      <div class="family-links">
-        <a class="family-go" href="https://kindergarten.onelittleteacher.com" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4a1.6 1.6 0 0 1 2.4-1.4l14 8a1.6 1.6 0 0 1 0 2.8l-14 8A1.6 1.6 0 0 1 5 20Z"/></svg>Open the free app<span class="sr-only"> (opens in a new tab)</span></a>
-        <a class="family-print" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8.5 12h7m-7 4h5"/></svg>Parent handout (PDF)<span class="sr-only"> (opens in a new tab)</span></a>
+      <p class="family-summary">Practice letters, counting and more in 5 to 10 minutes a day. Each child can follow the eight-week plan in English, Spanish or bilingual mode.</p>
+      <div class="family-links family-languages">
+        <a class="family-go" href="https://kindergarten.onelittleteacher.com/?lang=en" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4a1.6 1.6 0 0 1 2.4-1.4l14 8a1.6 1.6 0 0 1 0 2.8l-14 8A1.6 1.6 0 0 1 5 20Z"/></svg>Play in English<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="family-go" href="https://kindergarten.onelittleteacher.com/?lang=es" lang="es" hreflang="es" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M5 4a1.6 1.6 0 0 1 2.4-1.4l14 8a1.6 1.6 0 0 1 0 2.8l-14 8A1.6 1.6 0 0 1 5 20Z"/></svg>Jugar en español<span class="sr-only"> (se abre en otra pestaña)</span></a>
+        <a class="family-guide" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" target="_blank" rel="noopener">Parent handout (PDF)<span class="sr-only"> (opens in a new tab)</span></a>
+        <a class="family-guide" href="/downloads/On_My_Way_to_Kindergarten_Guia_Familiar_ES.pdf" lang="es" hreflang="es" target="_blank" rel="noopener">Guía en español (PDF)<span class="sr-only"> (se abre en otra pestaña)</span></a>
       </div>
       <p class="family-note">No account, email or purchase needed.</p>
     </div>
@@ -49,21 +51,46 @@
       <li><img src="/assets/families/i8.webp" alt="" width="64" height="64"><div><strong>Tell a story</strong>“One sock ran away from the laundry basket! Where do you think it went?”</div></li>
     </ul>
   </section>
-  <section class="family-paper" aria-labelledby="handout-title" id="parent-handout">
-    <a class="family-sample" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" target="_blank" rel="noopener"><img width="600" height="776" alt="Preview the printable On My Way to Kindergarten! parent handout (PDF, opens in a new tab)" src="/assets/families/handout.jpg"></a>
-    <div>
-      <p class="eyebrow">Print &amp; share</p>
-      <h2 id="handout-title">A page to send home</h2>
-      <p>Give families the first activity, simple directions and a QR code that opens the free app. Print a copy or share the PDF as it is.</p>
-      <a class="family-print" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" download="On_My_Way_to_Kindergarten_Family_Guide.pdf">Download handout</a>
-      <small>1-page PDF · US Letter</small>
-    </div>
+  <section class="family-paper" aria-label="Printable family guides" id="parent-handout">
+    <fieldset class="family-picker">
+      <legend class="sr-only">Parent handout language · <span lang="es">Idioma de la guía</span></legend>
+      <input class="sr-only" type="radio" name="paper-language" id="guide-en" value="en" aria-controls="paper-en" checked>
+      <label for="guide-en">English</label>
+      <input class="sr-only" type="radio" name="paper-language" id="guide-es" value="es" aria-controls="paper-es">
+      <label for="guide-es" lang="es">Español</label>
+      <div class="family-sheet" id="paper-en" lang="en">
+        <a class="family-sample" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" target="_blank" rel="noopener"><img width="600" height="776" alt="Open the On My Way to Kindergarten! family handout (PDF, opens in a new tab)" src="/assets/families/handout.jpg"></a>
+        <div>
+          <p class="eyebrow">Print &amp; share</p>
+          <h2 id="handout-title">A page to send home</h2>
+          <p>Share the first activity, home screen instructions and a QR code that opens the free app.</p>
+          <a class="family-print" href="/downloads/On_My_Way_to_Kindergarten_Family_Guide.pdf" download="On_My_Way_to_Kindergarten_Family_Guide.pdf">Download handout</a>
+          <small>1-page PDF · US Letter</small>
+        </div>
+      </div>
+      <div class="family-sheet" id="paper-es" lang="es">
+        <a class="family-sample" href="/downloads/On_My_Way_to_Kindergarten_Guia_Familiar_ES.pdf" target="_blank" rel="noopener" hreflang="es"><img width="600" height="776" alt="Abrir la guía familiar de ¡Rumbo al kínder! (PDF, se abre en otra pestaña)" src="/assets/families/handout-es.jpg"></a>
+        <div>
+          <p class="eyebrow">Imprime y comparte</p>
+          <h2>Guía para las familias</h2>
+          <p>Escanea el código QR para abrir la app en español. La guía explica cómo elegir el idioma de cada niño y jugar en casa.</p>
+          <a class="family-print" href="/downloads/On_My_Way_to_Kindergarten_Guia_Familiar_ES.pdf" download="On_My_Way_to_Kindergarten_Guia_Familiar_ES.pdf" hreflang="es">Descargar la guía</a>
+          <small>PDF de 1 página · Tamaño carta</small>
+        </div>
+      </div>
+    </fieldset>
   </section>
 </div>
 <section class="family-help" aria-labelledby="parents-title">
   <h2 id="parents-title">For grown-ups</h2>
   <details><summary>Where do we start?</summary>
     <p>Open the app and tap <strong>Add child</strong>. Pick a nickname and an animal, then tap <strong>Start today’s adventure</strong>. You’ll hear directions for three short activities. You can stop between activities and finish another time.</p>
+  </details>
+  <details><summary>How do I choose a language for my child?</summary>
+    <p>Choose a language when you add each child. In bilingual mode, your child hears directions in Spanish and practices skills in English. Switching languages keeps their stickers and progress.</p>
+  </details>
+  <details lang="es"><summary>¿Cómo elijo el idioma para cada niño?</summary>
+    <p>En <strong>Agregar niño</strong>, elige <strong>Español</strong>, <strong>English</strong> o <strong>Bilingüe</strong>. En el modo bilingüe, tu hijo escucha las instrucciones en español y practica en inglés. Cada niño conserva sus pegatinas y su progreso al cambiar de idioma.</p>
   </details>
   <details><summary>Can siblings share a device?</summary>
     <p>Yes. Open <strong>Grown-ups</strong> and choose <strong>Add child</strong> for each sibling. Tap the animal at the top to switch players. Each child keeps their own stickers, summer plan and practice journal.</p>
@@ -73,7 +100,7 @@
     <p>The code or private link works once and expires in 15 minutes. Anyone who uses it can view and change the family’s saved progress. Share only with a trusted grown-up. The handout’s QR code opens the public app and does not pair devices.</p>
   </details>
   <details><summary>Where is our progress saved?</summary>
-    <p>Progress stays in the browser you use. If you turn on family sync, the app also saves nicknames, animal pictures, activity counts, completed stops and journal ratings online for your connected devices. Use a nickname and keep at least one browser connected. Clearing your browser data can remove your access to saved progress.</p>
+    <p>Progress stays in the browser you use. If you turn on family sync, the app also saves nicknames, animal pictures, language choices, activity counts, completed stops and journal ratings online for your connected devices. Use a nickname and keep at least one browser connected. Clearing your browser data can remove your access to saved progress.</p>
   </details>
 </section>
 </main>
