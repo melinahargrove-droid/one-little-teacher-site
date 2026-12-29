@@ -1,0 +1,85 @@
+/* Family practice on the home page and the printable resource page. */
+@media(min-width:1101px){
+  header #navigation:has(.family-nav){gap:clamp(16px,2vw,38px);white-space:nowrap}
+  header #navigation:has(.family-nav) a{font-size:clamp(14px,1.21vw,20px)}
+}
+header .family-nav[aria-current]{color:var(--rose);text-decoration:underline;text-underline-offset:6px}
+.family-feature{max-width:1440px;margin:auto;padding:4px 4% 50px;scroll-margin-top:20px}
+.family-banner{position:relative;isolation:isolate;background:#fffdf9;overflow:hidden;border-radius:24px;border:1px solid #e5ddd0}
+.family-scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:39% center;z-index:-2}
+.family-banner:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(95deg,#fffdf9 0%,#fffdf9f2 28%,#fffdf9ab 37%,transparent 44%)}
+.family-copy{padding:clamp(30px,3.3vw,52px) 0 clamp(32px,3.6vw,56px) clamp(26px,3.4vw,54px);width:42%}
+.family-copy .eyebrow,.family-activities .eyebrow,.family-paper .eyebrow{font:700 .82rem/1.4 Arial,sans-serif;letter-spacing:.105em;color:#a62c54;margin:0 0 .75rem}
+.family-copy .eyebrow a{text-decoration:none}
+.family-copy .eyebrow a:hover{text-decoration:underline}
+.family-copy .eyebrow span{display:inline-block;margin-left:.15em;font-size:1.1em}
+.family-copy .family-title{margin:0;font:normal clamp(2.6rem,4.2vw,4.25rem)/1.04 Georgia,serif;letter-spacing:-.032em}
+.family-copy .family-title em{color:var(--rose)}
+.family-copy .family-summary{font-size:clamp(1rem,1.24vw,1.19rem);line-height:1.53;margin:18px 0 22px;max-width:36ch;text-wrap:pretty}
+.family-links{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.family-go,.family-print{min-height:49px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:1rem;font-weight:700;line-height:1.3;padding:11px 17px;text-align:center;text-decoration:none;border-radius:12px;border:2px solid}
+.family-go{background:var(--rose);color:white;border-color:var(--rose)}
+.family-go:hover{background:#942049;border-color:#942049}
+.family-print{background:white;color:var(--navy);border-color:var(--navy)}
+.family-print:hover{background:#edf4f8}
+.family-links svg{flex:none}
+.family-page .family-feature{padding-top:16px;padding-bottom:0}
+.family-more{display:grid;grid-template-columns:1fr 1.08fr;align-items:start;margin:auto;max-width:1440px;padding:clamp(36px,4vw,66px) 4%;gap:clamp(28px,4.5vw,74px)}
+.family-more h2,.family-help h2{font:normal clamp(1.9rem,2.65vw,2.75rem)/1.12 Georgia,serif;letter-spacing:-.02em;margin:0 0 14px}
+.family-more p{margin:0 0 1rem;line-height:1.55;font-size:1.0625rem}
+.family-activities ul{margin:18px 0 0;padding:0;list-style:none}
+.family-activities li{display:flex;align-items:center;gap:16px;margin-top:14px;line-height:1.45}
+.family-activities li img{flex:0 0 64px;width:64px;height:64px;mix-blend-mode:multiply}
+.family-activities li strong{display:block;margin:0 0 3px;color:#186b5b;font-size:1.0625rem}
+.family-paper{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);gap:clamp(18px,2.3vw,34px);align-items:center;align-self:stretch;background:#e6f2eb;border:1px solid #d5e6db;border-radius:24px;padding:clamp(22px,2.5vw,38px)}
+.family-paper h2{text-wrap:balance}
+.family-paper p{font-size:1rem}
+.family-paper .eyebrow{color:#196450}
+.family-sample{display:block;transform:rotate(-3deg);border-radius:3px;box-shadow:0 9px 18px #14392a22}
+.family-sample img{display:block;border-radius:inherit;width:100%;height:auto}
+.family-paper .family-print{padding:11px 16px}
+.family-paper small{display:block;font-size:.9rem;margin-top:10px}
+.family-help{border-top:1px solid var(--line);padding:36px 0 48px;max-width:1324px;width:92%;margin:auto}
+.family-help details{border-bottom:1px solid var(--line)}
+.family-help summary{font-weight:700;cursor:pointer;font-size:1.1rem;padding:14px 0}
+.family-help details p{max-width:76ch;margin:0 0 18px}
+.family-help summary:hover{color:var(--rose)}
+@media(max-width:1179px) and (min-width:901px){
+  .family-links{gap:9px;align-items:flex-start;flex-direction:column}
+  .family-scene{object-position:36% 48%}
+  .family-more{gap:28px}
+  .family-paper{grid-template-columns:minmax(0,35%) minmax(0,1fr);gap:18px;padding:22px}
+}
+@media(max-width:900px){
+  .family-feature{padding:6px 5% 36px}
+  .family-banner{display:flex;flex-direction:column;background:#fffdf9}
+  .family-copy{width:100%;text-align:center;padding:30px 22px 0}
+  .family-copy .family-title{font-size:clamp(2.25rem,6.8vw,3.5rem)}
+  .family-copy .family-summary{max-width:50ch;margin:14px auto 19px}
+  .family-scene{position:relative;order:2;display:block;object-fit:contain;width:153%;max-width:none;margin:-4% 0 0 -53%;height:auto;mask-image:linear-gradient(transparent,#000 19%)}
+  .family-banner:before{display:none}
+  .family-links{justify-content:center}
+  .family-more{grid-template-columns:1fr;padding:36px 5%;gap:32px}
+  .family-paper{grid-template-columns:minmax(0,34%) minmax(0,1fr);padding:30px;gap:32px}
+  .family-help{width:90%}
+}
+@media(max-width:540px){
+  .family-banner,.family-paper{border-radius:18px}
+  .family-copy{padding:25px 16px 0}
+  .family-copy .family-title{font-size:clamp(1.95rem,8.6vw,2.6rem)}
+  .family-links{margin:auto;max-width:320px;gap:10px}
+  .family-links a{width:100%}
+  .family-activities li{gap:12px}
+  .family-activities li img{width:54px;height:54px;flex-basis:54px}
+  .family-paper{grid-template-columns:1fr;text-align:center;gap:23px;padding:26px 21px}
+  .family-sample{width:49%;max-width:164px;margin:0 auto}
+  .family-paper h2{font-size:1.9rem}
+  .family-help summary{font-size:1.03rem}
+}
+@media(max-width:370px){header:has(.family-nav){gap:10px}header:has(.family-nav) .brand{width:164px}}
+@media print{
+  .family-page header,.family-page footer,.family-page .family-links,.family-page .family-paper .family-print{display:none}
+  .family-page .family-paper,.family-page .family-activities{break-inside:avoid}
+}
+.family-copy .family-note{margin:12px 0 0;font-size:.94rem;color:#405969}
+#catalog-grid > .card .cover.family-cover img{object-fit:cover;object-position:84% center;border-radius:8px}
